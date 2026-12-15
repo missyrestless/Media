@@ -1,7 +1,7 @@
 #!/bin/bash
 #
-# mvem - move media files from the Downloads folder to the respective Misc folder
-#        move the renamed media files from the Misc folder to the model folders
+# mvem - move media files from the Downloads folder to the respective tmp folder
+#        move the renamed media files from the tmp folder to the model folders
 
 SCRIPT_PATH="$(
   cd "$(dirname "$0")"

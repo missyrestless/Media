@@ -1,7 +1,7 @@
 #!/bin/bash
 #
-# mvem - move media files from the Downloads folder to the respective Misc folder
-#        move the renamed media files from the Misc folder to the model folders
+# mvem - move media files from the Downloads folder to the respective tmp folder
+#        move the renamed media files from the tmp folder to the model folders
 
 SCRIPT_PATH="$(
   cd "$(dirname "$0")"
@@ -12,7 +12,7 @@ have_real=$(type -p realpath)
 
 cd "${SCRIPT_PATH}"
 
-[ -d Misc ] || mkdir Misc
+[ -d tmp ] || mkdir tmp
 
 have_dl=
 for i in ${HOME}/Downloads/*.mp3
@@ -21,11 +21,11 @@ do
   have_dl=1
   break
 done
-[ "${have_dl}" ] && mv ${HOME}/Downloads/*.mp3 Misc
+[ "${have_dl}" ] && mv ${HOME}/Downloads/*.mp3 tmp
 
-for i in Misc/*.mp3
+for i in tmp/*.mp3
 do
-  [ "$i" == "Misc/*.mp3" ] && continue
+  [ "$i" == "tmp/*.mp3" ] && continue
   j=$(basename "$i")
   k=$(echo "$j" | awk '{ print $1 }')
   l=$(echo "$j" | awk '{ print $2 }')

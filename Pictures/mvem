@@ -1,7 +1,7 @@
 #!/bin/bash
 #
-# mvem - move media files from the Downloads folder to the respective Misc folder
-#        move the renamed media files from the Misc folder to the model folders
+# mvem - move media files from the Downloads folder to the respective tmp folder
+#        move the renamed media files from the tmp folder to the model folders
 
 SCRIPT_PATH="$(
   cd "$(dirname "$0")"
@@ -12,7 +12,7 @@ have_real=$(type -p realpath)
 
 cd "${SCRIPT_PATH}"
 
-[ -d Misc ] || mkdir Misc
+[ -d tmp ] || mkdir tmp
 
 for pref in kindroid 17
 do
@@ -23,7 +23,7 @@ do
     have_dl=1
     break
   done
-  [ "${have_dl}" ] && mv ${HOME}/Downloads/${pref}*.jpg Misc
+  [ "${have_dl}" ] && mv ${HOME}/Downloads/${pref}*.jpg tmp
   have_dl=
   for i in ${HOME}/Downloads/${pref}*.png
   do
@@ -31,13 +31,13 @@ do
     have_dl=1
     break
   done
-  [ "${have_dl}" ] && mv ${HOME}/Downloads/${pref}*.png Misc
+  [ "${have_dl}" ] && mv ${HOME}/Downloads/${pref}*.png tmp
 done
 
-for i in Misc/*.jpg Misc/*.png
+for i in tmp/*.jpg tmp/*.png
 do
-  [ "$i" == "Misc/*.jpg" ] && continue
-  [ "$i" == "Misc/*.png" ] && continue
+  [ "$i" == "tmp/*.jpg" ] && continue
+  [ "$i" == "tmp/*.png" ] && continue
   j=$(basename "$i")
   k=$(echo "$j" | awk -F '_' '{ print $1 }')
   l=$(echo "$j" | awk -F '_' '{ print $2 }')

@@ -55,7 +55,7 @@ echo "| Artist Folder | Artist Folder | Artist Folder |" >> README.md
 echo "| ------------- | ------------- | ------------- |" >> README.md
 numcol=0
 while IFS= read -r i; do
-  [ "$i" == "Music/Misc" ] && continue
+  [ "$i" == "Music/tmp" ] && continue
   [ "$i" == "Music" ] && continue
   avi=$(basename "$i")
   printf "| [${avi} Songs]($i/README.md) " >> README.md
@@ -78,7 +78,7 @@ echo "| Avatar Folder | Avatar Folder | Avatar Folder |" >> README.md
 echo "| ------------- | ------------- | ------------- |" >> README.md
 numcol=0
 while IFS= read -r i; do
-  [ "$i" == "Movies/Misc" ] && continue
+  [ "$i" == "Movies/tmp" ] && continue
   [ "$i" == "Movies" ] && continue
   avi=$(basename "$i")
   printf "| [${avi} Videos]($i/README.md) " >> README.md
@@ -102,7 +102,7 @@ echo "| Avatar Images | Avatar Slideshow | Avatar Images | Avatar Slideshow |" >
 echo "| ------------- | ---------------- | ------------- | ---------------- |" >> README.md
 numcol=0
 while IFS= read -r i; do
-  [ "$i" == "Pictures/Misc" ] && continue
+  [ "$i" == "Pictures/tmp" ] && continue
   [ "$i" == "Pictures" ] && continue
   avi=$(basename "$i")
   printf "| [${avi} Images]($i/README.md) | [${avi} Slideshow]($i/slides.html) " >> README.md

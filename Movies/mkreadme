@@ -17,7 +17,7 @@ echo "" >> README.md
 for avi in *
 do
   [ -d ${avi} ] || continue
-  [ "${avi}" == "Misc" ] && continue
+  [ "${avi}" == "tmp" ] && continue
   echo "## [${avi}](${avi}/README.md)" >> README.md
   echo "" >> README.md
   find ${avi} -type f -name "*.mp4" | while read i

@@ -28,7 +28,7 @@ fi
 for avi in *
 do
   [ -d ${avi} ] || continue
-  [ "${avi}" == "Misc" ] && continue
+  [ "${avi}" == "tmp" ] && continue
   cd ${avi}
   # echo "<!-- theme: gaia -->" > slides.md
   echo "---" > slides.md

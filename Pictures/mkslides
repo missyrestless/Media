@@ -54,19 +54,17 @@ do
     echo "" >> slides.md
   done
 # 
-# Unable to get auto play to work with either of these methods
-# 
 # Adding javascript to the markdown
 #
-# echo "<script>" >> slides.md
-# echo "setInterval(() => {" >> slides.md
-# echo "  const nextBtn = document.querySelector('button[data-bespoke-marp-osc="next"]');" >> slides.md
-# echo "  const targetKey = nextBtn && nextBtn.disabled ? 'Home' : 'ArrowRight';" >> slides.md
-# echo "  document.dispatchEvent(new KeyboardEvent('keydown', { key: targetKey }));" >> slides.md
-# echo "}, 5000);" >> slides.md
-# echo "</script>" >> slides.md
-#
-  ${MARP} --theme ../gaia.scss slides.md -o slides.html
+  echo "<script>" >> slides.md
+  echo "setInterval(() => {" >> slides.md
+  echo "  const nextBtn = document.querySelector('button[data-bespoke-marp-osc="next"]');" >> slides.md
+  echo "  const targetKey = nextBtn && nextBtn.disabled ? 'Home' : 'ArrowRight';" >> slides.md
+  echo "  document.dispatchEvent(new KeyboardEvent('keydown', { key: targetKey }));" >> slides.md
+  echo "}, 5000);" >> slides.md
+  echo "</script>" >> slides.md
+
+  ${MARP} --html --theme ../gaia.scss slides.md -o slides.html
 # 
 # Adding javascript to the generated HTML
 #

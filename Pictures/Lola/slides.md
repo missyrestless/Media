@@ -27,3 +27,10 @@ style: |
 
 ![bg contain](./Lola_Thunder_Camp_4.jpg)
 
+<script>
+setInterval(() => {
+  const nextBtn = document.querySelector('button[data-bespoke-marp-osc=next]');
+  const targetKey = nextBtn && nextBtn.disabled ? 'Home' : 'ArrowRight';
+  document.dispatchEvent(new KeyboardEvent('keydown', { key: targetKey }));
+}, 5000);
+</script>

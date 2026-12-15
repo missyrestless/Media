@@ -33,6 +33,17 @@ do
   # echo "<!-- theme: gaia -->" > slides.md
   echo "---" > slides.md
   echo "marp: true" >> slides.md
+  echo "transition: dissolve" >> slides.md
+  echo "style: |" >> slides.md
+  echo "  @keyframes marp-transition-dissolve {" >> slides.md
+  echo "    from {" >> slides.md
+  echo "      opacity: 1;" >> slides.md
+  echo "      --marp-transition-duration: 1s;" >> slides.md
+  echo "    }" >> slides.md
+  echo "    to {" >> slides.md
+  echo "      opacity: 0;" >> slides.md
+  echo "    }" >> slides.md
+  echo "  }" >> slides.md
 
   find . -type f \
     \( -name "*.png" -o -name "*.jpg" \) | while read j

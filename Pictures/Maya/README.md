@@ -2,6 +2,8 @@
 
 These image files of Maya were all generated using AI.
 
+- [Maya Slideshow](slides.html)
+
 ## [./Maya_Thunder_Hottub_3.jpg](./Maya_Thunder_Hottub_3.jpg)
 
 ![./Maya_Thunder_Hottub_3.jpg](./Maya_Thunder_Hottub_3.jpg)

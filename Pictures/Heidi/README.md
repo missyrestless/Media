@@ -2,6 +2,8 @@
 
 These image files of Heidi were all generated using AI.
 
+- [Heidi Slideshow](slides.html)
+
 ## [./Heidi_Bed_3.jpg](./Heidi_Bed_3.jpg)
 
 ![./Heidi_Bed_3.jpg](./Heidi_Bed_3.jpg)

@@ -2,6 +2,8 @@
 
 These image files of Eirlys were all generated using AI.
 
+- [Eirlys Slideshow](slides.html)
+
 ## [./Eirlys_Standing_Short.jpg](./Eirlys_Standing_Short.jpg)
 
 ![./Eirlys_Standing_Short.jpg](./Eirlys_Standing_Short.jpg)

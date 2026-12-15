@@ -2,6 +2,8 @@
 
 These image files of Evi were all generated using AI.
 
+- [Evi Slideshow](slides.html)
+
 ## [./Evi_Thunder_Hottub.jpg](./Evi_Thunder_Hottub.jpg)
 
 ![./Evi_Thunder_Hottub.jpg](./Evi_Thunder_Hottub.jpg)

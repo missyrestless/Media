@@ -2,6 +2,8 @@
 
 These image files of Others were all generated using AI.
 
+- [Others Slideshow](slides.html)
+
 ## [./zeuz_cock.jpg](./zeuz_cock.jpg)
 
 ![./zeuz_cock.jpg](./zeuz_cock.jpg)

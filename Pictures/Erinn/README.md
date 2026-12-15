@@ -2,6 +2,8 @@
 
 These image files of Erinn were all generated using AI.
 
+- [Erinn Slideshow](slides.html)
+
 ## [./Erinn_Bed_Pussy.jpg](./Erinn_Bed_Pussy.jpg)
 
 ![./Erinn_Bed_Pussy.jpg](./Erinn_Bed_Pussy.jpg)

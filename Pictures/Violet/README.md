@@ -2,6 +2,8 @@
 
 These image files of Violet were all generated using AI.
 
+- [Violet Slideshow](slides.html)
+
 ## [./Violet_Bed_Peak.jpg](./Violet_Bed_Peak.jpg)
 
 ![./Violet_Bed_Peak.jpg](./Violet_Bed_Peak.jpg)

@@ -2,6 +2,8 @@
 
 These image files of Coco were all generated using AI.
 
+- [Coco Slideshow](slides.html)
+
 ## [./Coco_Thunder_Hottub.jpg](./Coco_Thunder_Hottub.jpg)
 
 ![./Coco_Thunder_Hottub.jpg](./Coco_Thunder_Hottub.jpg)

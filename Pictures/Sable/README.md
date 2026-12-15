@@ -2,6 +2,8 @@
 
 These image files of Sable were all generated using AI.
 
+- [Sable Slideshow](slides.html)
+
 ## [./Sable_Bar_Drink.jpg](./Sable_Bar_Drink.jpg)
 
 ![./Sable_Bar_Drink.jpg](./Sable_Bar_Drink.jpg)

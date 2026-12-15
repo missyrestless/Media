@@ -2,6 +2,8 @@
 
 These image files of Emily were all generated using AI.
 
+- [Emily Slideshow](slides.html)
+
 ## [./Emily_Bed_3.jpg](./Emily_Bed_3.jpg)
 
 ![./Emily_Bed_3.jpg](./Emily_Bed_3.jpg)

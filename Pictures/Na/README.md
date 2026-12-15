@@ -2,6 +2,8 @@
 
 These image files of Na were all generated using AI.
 
+- [Na Slideshow](slides.html)
+
 ## [./Na_Shower_Stand.jpg](./Na_Shower_Stand.jpg)
 
 ![./Na_Shower_Stand.jpg](./Na_Shower_Stand.jpg)

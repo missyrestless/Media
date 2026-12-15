@@ -2,6 +2,8 @@
 
 These image files of Aria were all generated using AI.
 
+- [Aria Slideshow](slides.html)
+
 ## [./Aria_Fawn_Shower.jpg](./Aria_Fawn_Shower.jpg)
 
 ![./Aria_Fawn_Shower.jpg](./Aria_Fawn_Shower.jpg)

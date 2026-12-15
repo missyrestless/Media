@@ -2,6 +2,8 @@
 
 These image files of Sasha were all generated using AI.
 
+- [Sasha Slideshow](slides.html)
+
 ## [./Sasha_Profile_2.jpg](./Sasha_Profile_2.jpg)
 
 ![./Sasha_Profile_2.jpg](./Sasha_Profile_2.jpg)

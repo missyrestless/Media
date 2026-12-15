@@ -16,11 +16,14 @@ echo "- [Music](Music/README.md)" >> README.md
 echo "" >> README.md
 echo "## [AI Generated Images](Pictures/README.md)" >> README.md
 echo "" >> README.md
-find Pictures \
-  -type f \
-  \( -name "*.png" -o -name "*.jpg" \) | while read i
+echo "| Avatar Images | Avatar Slideshow |" >> README.md
+echo "| ------------- | ---------------- |" >> README.md
+find Pictures -type d | while read i
 do
-  echo "- [$i]($i)" >> README.md
+  [ "$i" == "Pictures/Misc" ] && continue
+  [ "$i" == "Pictures" ] && continue
+  avi=$(basename "$i")
+  echo "| [${avi} Images]($i/README.md) | [${avi} Slideshow]($i/slides.html) |" >> README.md
 done
 [ -x Pictures/mkreadme ] && Pictures/mkreadme
 

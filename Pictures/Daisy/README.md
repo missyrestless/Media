@@ -2,6 +2,8 @@
 
 These image files of Daisy were all generated using AI.
 
+- [Daisy Slideshow](slides.html)
+
 ## [./Daisy_Beach_Nude_1.jpg](./Daisy_Beach_Nude_1.jpg)
 
 ![./Daisy_Beach_Nude_1.jpg](./Daisy_Beach_Nude_1.jpg)

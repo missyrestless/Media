@@ -2,6 +2,8 @@
 
 These image files of Summer were all generated using AI.
 
+- [Summer Slideshow](slides.html)
+
 ## [./Summer_Daisy_Boards.jpg](./Summer_Daisy_Boards.jpg)
 
 ![./Summer_Daisy_Boards.jpg](./Summer_Daisy_Boards.jpg)

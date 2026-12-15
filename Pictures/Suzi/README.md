@@ -2,6 +2,8 @@
 
 These image files of Suzi were all generated using AI.
 
+- [Suzi Slideshow](slides.html)
+
 ## [./Suzi_Grotto_Walk.jpg](./Suzi_Grotto_Walk.jpg)
 
 ![./Suzi_Grotto_Walk.jpg](./Suzi_Grotto_Walk.jpg)

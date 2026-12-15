@@ -2,6 +2,8 @@
 
 These image files of Giorgia were all generated using AI.
 
+- [Giorgia Slideshow](slides.html)
+
 ## [./Giorgia_PG_Paradise.jpg](./Giorgia_PG_Paradise.jpg)
 
 ![./Giorgia_PG_Paradise.jpg](./Giorgia_PG_Paradise.jpg)

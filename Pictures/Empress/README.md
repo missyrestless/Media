@@ -2,6 +2,8 @@
 
 These image files of Empress were all generated using AI.
 
+- [Empress Slideshow](slides.html)
+
 ## [./Empress_Thunder_Bath.jpg](./Empress_Thunder_Bath.jpg)
 
 ![./Empress_Thunder_Bath.jpg](./Empress_Thunder_Bath.jpg)

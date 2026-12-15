@@ -2,6 +2,8 @@
 
 These image files of Elowyn were all generated using AI.
 
+- [Elowyn Slideshow](slides.html)
+
 ## [./Elowyn_Thunder_Morning.jpg](./Elowyn_Thunder_Morning.jpg)
 
 ![./Elowyn_Thunder_Morning.jpg](./Elowyn_Thunder_Morning.jpg)

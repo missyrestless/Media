@@ -1,6 +1,6 @@
 all: clean
-	./mkreadmes
 	Pictures/mkslides
+	./mkreadmes
 
 clean:
 	rm -f .DS_Store */.DS_Store */*/.DS_Store

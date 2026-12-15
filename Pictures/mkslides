@@ -1,0 +1,44 @@
+#!/bin/bash
+
+SCRIPT_PATH="$(
+  cd "$(dirname "$0")"
+  pwd -P
+)"
+have_real=$(type -p realpath)
+[ "${have_real}" ] && SCRIPT_PATH="$(realpath $SCRIPT_PATH)"
+
+cd "${SCRIPT_PATH}"
+
+MARP=
+have_marp=$(type -p marp)
+if [ "${have_marp}" ]; then
+  MARP=marp
+else
+  have_marp=$(type -p marp-cli)
+  if [ "${have_marp}" ]; then
+    MARP=marp-cli
+  else
+    echo "ERROR: cannot locate marp. Exiting."
+    exit 1
+  fi
+fi
+
+for avi in *
+do
+  [ -d ${avi} ] || continue
+  [ "${avi}" == "Misc" ] && continue
+  cd ${avi}
+  echo "---" > slides.md
+  echo "marp: true" >> slides.md
+
+  find . -type f \
+    \( -name "*.png" -o -name "*.jpg" \) | while read j
+  do
+    echo "---" >> slides.md
+    echo "" >> slides.md
+    echo "![bg contain]($j)" >> slides.md
+    echo "" >> slides.md
+  done
+  ${MARP} --theme gaia slides.md -o slides.html
+  cd ..
+done

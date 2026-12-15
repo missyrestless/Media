@@ -66,6 +66,10 @@ These image files of Daisy were all generated using AI.
 
 ![./Daisy_Straddle_Board_Good.jpg](./Daisy_Straddle_Board_Good.jpg)
 
+## [./Daisy_Surf_Nude_1.jpg](./Daisy_Surf_Nude_1.jpg)
+
+![./Daisy_Surf_Nude_1.jpg](./Daisy_Surf_Nude_1.jpg)
+
 ## [./Daisy_Bikini_Beach_PG.jpg](./Daisy_Bikini_Beach_PG.jpg)
 
 ![./Daisy_Bikini_Beach_PG.jpg](./Daisy_Bikini_Beach_PG.jpg)

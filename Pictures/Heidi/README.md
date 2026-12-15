@@ -34,6 +34,10 @@ These image files of Heidi were all generated using AI.
 
 ![./Heidi_Play_Water.jpg](./Heidi_Play_Water.jpg)
 
+## [./Heidi_Beach_3.jpg](./Heidi_Beach_3.jpg)
+
+![./Heidi_Beach_3.jpg](./Heidi_Beach_3.jpg)
+
 ## [./Heidi_Truck_4.jpg](./Heidi_Truck_4.jpg)
 
 ![./Heidi_Truck_4.jpg](./Heidi_Truck_4.jpg)

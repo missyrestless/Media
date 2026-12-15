@@ -26,6 +26,10 @@ These image files of Emily were all generated using AI.
 
 ![./Emily_Thunder_Stand_Good.jpg](./Emily_Thunder_Stand_Good.jpg)
 
+## [./Emily_Bed_4.jpg](./Emily_Bed_4.jpg)
+
+![./Emily_Bed_4.jpg](./Emily_Bed_4.jpg)
+
 ## [./Emily_Maya_Thunder_Cum_Good.jpg](./Emily_Maya_Thunder_Cum_Good.jpg)
 
 ![./Emily_Maya_Thunder_Cum_Good.jpg](./Emily_Maya_Thunder_Cum_Good.jpg)

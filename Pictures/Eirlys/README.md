@@ -64,6 +64,10 @@ These image files of Eirlys were all generated using AI.
 
 ![./Eirlys_Lagoon_Nude.jpg](./Eirlys_Lagoon_Nude.jpg)
 
+## [./Eirlys_Bed_Black_PG.jpg](./Eirlys_Bed_Black_PG.jpg)
+
+![./Eirlys_Bed_Black_PG.jpg](./Eirlys_Bed_Black_PG.jpg)
+
 ## [./Eirlys_Bed_Violin.jpg](./Eirlys_Bed_Violin.jpg)
 
 ![./Eirlys_Bed_Violin.jpg](./Eirlys_Bed_Violin.jpg)

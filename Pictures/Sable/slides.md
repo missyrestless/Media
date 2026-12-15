@@ -22,7 +22,15 @@ marp: true
 
 ---
 
+![bg contain](./Sable_Thunder_Shower_1.jpg)
+
+---
+
 ![bg contain](./Sable_Thunder_Hottub_1.jpg)
+
+---
+
+![bg contain](./Sable_Shower_1.jpg)
 
 ---
 

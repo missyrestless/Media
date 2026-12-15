@@ -62,6 +62,10 @@ marp: true
 
 ---
 
+![bg contain](./Eirlys_Bed_Black_PG.jpg)
+
+---
+
 ![bg contain](./Eirlys_Bed_Violin.jpg)
 
 ---

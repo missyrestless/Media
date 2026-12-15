@@ -1,4 +1,17 @@
 #!/bin/bash
+#
+# mkreadmes - generate readmes from media files
+
+close_table() {
+  case $1 in
+    1)
+      printf "| | |\n" >> README.md
+      ;;
+    2)
+      printf "| |\n" >> README.md
+      ;;
+  esac
+}
 
 echo "# AI Generated Media" > README.md
 echo "" >> README.md
@@ -32,38 +45,73 @@ echo "- Audio  (\`.mp3\`, \`.mp4\`, \`.wav\`)" >> README.md
 echo "- Video  (\`.mp4\`)" >> README.md
 echo "- Images (\`.jpg\`, \`.png\`)" >> README.md
 echo "" >> README.md
-echo "## [AI Generated Images](Pictures/README.md)" >> README.md
-echo "" >> README.md
-echo "| Avatar Images | Avatar Slideshow |" >> README.md
-echo "| ------------- | ---------------- |" >> README.md
-find Pictures -type d | while read i
-do
-  [ "$i" == "Pictures/Misc" ] && continue
-  [ "$i" == "Pictures" ] && continue
-  avi=$(basename "$i")
-  echo "| [${avi} Images]($i/README.md) | [${avi} Slideshow]($i/slides.html) |" >> README.md
-done
-[ -x Pictures/mkreadme ] && Pictures/mkreadme
 
-echo "" >> README.md
+# Table of AI Music artists
 echo "## [AI Generated Music](Music/README.md)" >> README.md
 echo "" >> README.md
-find Music \
-  -type f \
-  \( -name "*.mp4" -o -name "*.wav" -o -name "*.mp3" \) | while read i
-do
-  echo "- [$i]($i)" >> README.md
-done
+echo "- [All AI Generated Music](Music/README.md)" >> README.md
+echo "" >> README.md
+echo "| Artist Folder | Artist Folder | Artist Folder |" >> README.md
+echo "| ------------- | ------------- | ------------- |" >> README.md
+numcol=0
+while IFS= read -r i; do
+  [ "$i" == "Music/Misc" ] && continue
+  [ "$i" == "Music" ] && continue
+  avi=$(basename "$i")
+  printf "| [${avi} Songs]($i/README.md) " >> README.md
+  ((numcol++))
+  [ ${numcol} -eq 3 ] && {
+    printf "|\n" >> README.md
+    numcol=0
+  }
+done < <(find Music -type d)
+close_table ${numcol}
 [ -x Music/mkreadme ] && Music/mkreadme
 
+# Table of AI Video models
 echo "" >> README.md
 echo "## [AI Generated Video](Movies/README.md)" >> README.md
 echo "" >> README.md
-find Movies \
-  -type f \
-  -name "*.mp4" | while read i
-do
-  echo "- [$i]($i)" >> README.md
-done
+echo "- [All AI Generated Videos](Movies/README.md)" >> README.md
+echo "" >> README.md
+echo "| Avatar Folder | Avatar Folder | Avatar Folder |" >> README.md
+echo "| ------------- | ------------- | ------------- |" >> README.md
+numcol=0
+while IFS= read -r i; do
+  [ "$i" == "Movies/Misc" ] && continue
+  [ "$i" == "Movies" ] && continue
+  avi=$(basename "$i")
+  printf "| [${avi} Videos]($i/README.md) " >> README.md
+  ((numcol++))
+  [ ${numcol} -eq 3 ] && {
+    printf "|\n" >> README.md
+    numcol=0
+  }
+done < <(find Movies -type d)
+close_table ${numcol}
 echo "" >> README.md
 [ -x Movies/mkreadme ] && Movies/mkreadme
+
+# Table of AI Image models
+echo "" >> README.md
+echo "## [AI Generated Images](Pictures/README.md)" >> README.md
+echo "" >> README.md
+echo "- [All AI Generated Images](Pictures/README.md)" >> README.md
+echo "" >> README.md
+echo "| Avatar Images | Avatar Slideshow | Avatar Images | Avatar Slideshow |" >> README.md
+echo "| ------------- | ---------------- | ------------- | ---------------- |" >> README.md
+numcol=0
+while IFS= read -r i; do
+  [ "$i" == "Pictures/Misc" ] && continue
+  [ "$i" == "Pictures" ] && continue
+  avi=$(basename "$i")
+  printf "| [${avi} Images]($i/README.md) | [${avi} Slideshow]($i/slides.html) " >> README.md
+  ((numcol++))
+  [ ${numcol} -eq 2 ] && {
+    printf "|\n" >> README.md
+    numcol=0
+  }
+done < <(find Pictures -type d)
+close_table ${numcol}
+echo "" >> README.md
+[ -x Pictures/mkreadme ] && Pictures/mkreadme

@@ -1,4 +1,16 @@
 #!/bin/bash
+#
+# mvem - move media files from the Downloads folder to the respective Misc folder
+#        move the renamed media files from the Misc folder to the model folders
+
+SCRIPT_PATH="$(
+  cd "$(dirname "$0")"
+  pwd -P
+)"
+have_real=$(type -p realpath)
+[ "${have_real}" ] && SCRIPT_PATH="$(realpath $SCRIPT_PATH)"
+
+cd "${SCRIPT_PATH}"
 
 for mvem in */mvem
 do

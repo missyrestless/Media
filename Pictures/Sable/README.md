@@ -24,9 +24,17 @@ These image files of Sable were all generated using AI.
 
 ![./Sable_Dining_Room.jpg](./Sable_Dining_Room.jpg)
 
+## [./Sable_Thunder_Shower_1.jpg](./Sable_Thunder_Shower_1.jpg)
+
+![./Sable_Thunder_Shower_1.jpg](./Sable_Thunder_Shower_1.jpg)
+
 ## [./Sable_Thunder_Hottub_1.jpg](./Sable_Thunder_Hottub_1.jpg)
 
 ![./Sable_Thunder_Hottub_1.jpg](./Sable_Thunder_Hottub_1.jpg)
+
+## [./Sable_Shower_1.jpg](./Sable_Shower_1.jpg)
+
+![./Sable_Shower_1.jpg](./Sable_Shower_1.jpg)
 
 ## [./Sable_Deck_Background.jpg](./Sable_Deck_Background.jpg)
 

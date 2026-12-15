@@ -1,4 +1,6 @@
 #!/bin/bash
+#
+# mkslides - generate markdown and html for slide presentations of included image media
 
 SCRIPT_PATH="$(
   cd "$(dirname "$0")"

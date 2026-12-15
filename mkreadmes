@@ -1,0 +1,48 @@
+#!/bin/bash
+
+echo "# AI Generated Media" > README.md
+echo "" >> README.md
+echo "This repository holds the framework used to generate readme documents for a hierarchy" >> README.md
+echo "of media files. The media are not contained in this repo, just the scripts and readme's." >> README.md
+echo "" >> README.md
+echo "Type 'make' to generate the readme's once the media files are in place." >> README.md
+echo "" >> README.md
+echo "These images, videos, and audio files were all generated using AI." >> README.md
+echo "" >> README.md
+echo "- [Images](Pictures/README.md)" >> README.md
+echo "- [Videos](Movies/README.md)" >> README.md
+echo "- [Music](Music/README.md)" >> README.md
+
+echo "" >> README.md
+echo "## [AI Generated Images](Pictures/README.md)" >> README.md
+echo "" >> README.md
+find Pictures \
+  -type f \
+  \( -name "*.png" -o -name "*.jpg" \) | while read i
+do
+  echo "- [$i]($i)" >> README.md
+done
+[ -x Pictures/mkreadme ] && Pictures/mkreadme
+
+echo "" >> README.md
+echo "## [AI Generated Music](Music/README.md)" >> README.md
+echo "" >> README.md
+find Music \
+  -type f \
+  \( -name "*.mp4" -o -name "*.wav" -o -name "*.mp3" \) | while read i
+do
+  echo "- [$i]($i)" >> README.md
+done
+[ -x Music/mkreadme ] && Music/mkreadme
+
+echo "" >> README.md
+echo "## [AI Generated Video](Movies/README.md)" >> README.md
+echo "" >> README.md
+find Movies \
+  -type f \
+  -name "*.mp4" | while read i
+do
+  echo "- [$i]($i)" >> README.md
+done
+echo "" >> README.md
+[ -x Movies/mkreadme ] && Movies/mkreadme

@@ -1,0 +1,43 @@
+#!/bin/bash
+
+SCRIPT_PATH="$(
+  cd "$(dirname "$0")"
+  pwd -P
+)"
+have_real=$(type -p realpath)
+[ "${have_real}" ] && SCRIPT_PATH="$(realpath $SCRIPT_PATH)"
+
+cd "${SCRIPT_PATH}"
+
+echo "# AI Generated Images" > README.md
+echo "" >> README.md
+echo "These image files were all generated using AI." >> README.md
+
+echo "" >> README.md
+for avi in *
+do
+  [ -d ${avi} ] || continue
+  [ "${avi}" == "Misc" ] && continue
+  echo "## [${avi}](${avi}/README.md)" >> README.md
+  echo "" >> README.md
+  find ${avi} -type f \
+    \( -name "*.png" -o -name "*.jpg" \) | while read i
+  do
+    echo "- [$i]($i)" >> README.md
+  done
+  echo "" >> README.md
+  cd ${avi}
+  echo "# AI Generated Images of ${avi}" > README.md
+  echo "" >> README.md
+  echo "These image files of ${avi} were all generated using AI." >> README.md
+  echo "" >> README.md
+  find . -type f \
+    \( -name "*.png" -o -name "*.jpg" \) | while read j
+  do
+    echo "## [$j]($j)" >> README.md
+    echo "" >> README.md
+    echo "![$j]($j)" >> README.md
+    echo "" >> README.md
+  done
+  cd ..
+done

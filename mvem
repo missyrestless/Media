@@ -1,0 +1,11 @@
+#!/bin/bash
+
+for mvem in */mvem
+do
+    [ "${mvem}" == "*/mvem" ] && continue
+    [ -x "${mvem}" ] || continue
+    folder=$(dirname "${mvem}")
+    cd "${folder}"
+    ./mvem
+    cd ..
+done

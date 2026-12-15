@@ -1,0 +1,42 @@
+#!/bin/bash
+
+SCRIPT_PATH="$(
+  cd "$(dirname "$0")"
+  pwd -P
+)"
+have_real=$(type -p realpath)
+[ "${have_real}" ] && SCRIPT_PATH="$(realpath $SCRIPT_PATH)"
+
+cd "${SCRIPT_PATH}"
+
+echo "# AI Generated Music" > README.md
+echo "" >> README.md
+echo "These audio files were all generated using AI." >> README.md
+
+echo "" >> README.md
+for avi in *
+do
+  [ -d ${avi} ] || continue
+  [ "${avi}" == "Misc" ] && continue
+  echo "## [${avi}](${avi}/README.md)" >> README.md
+  echo "" >> README.md
+  find ${avi} \
+    -type f \
+    \( -name "*.mp4" -o -name "*.wav" -o -name "*.mp3" \) | while read i
+  do
+    echo "- [$i]($i)" >> README.md
+  done
+  echo "" >> README.md
+  cd ${avi}
+  echo "# AI Generated Music by ${avi}" > README.md
+  echo "" >> README.md
+  echo "These audio files by ${avi} were all generated using AI." >> README.md
+  echo "" >> README.md
+  find . -type f \
+    \( -name "*.mp4" -o -name "*.wav" -o -name "*.mp3" \) | while read j
+  do
+    echo "- [$j]($j)" >> README.md
+  done
+  echo "" >> README.md
+  cd ..
+done

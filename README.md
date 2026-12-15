@@ -11,6 +11,23 @@ These images, videos, and audio files were all generated using AI.
 - [Videos](Movies/README.md)
 - [Music](Music/README.md)
 
+<img alt="Emily Maya Rug PG" src="Pictures/Emily/Emily_Maya_Rug_PG.jpg" />
+
+## Setup and Usage
+
+- Add audio, video, and images to the `Music`, `Movies`, and `Pictures` folders
+- Install [Marp CLI](https://marp.app/)
+- Execute `make`
+- Add and configure the [Markdown viewer extension](https://chromewebstore.google.com/detail/ckkdlimhmcjmikdlpkmbgfkaikojcbjk)
+- Open [README.md](README.md) with a file URL in your browser
+
+I use this framework for my AI generated media but it can be any media you want
+as long as you use the supported file types and filename extensions:
+
+- Audio  (`.mp3`, `.mp4`, `.wav`)
+- Video  (`.mp4`)
+- Images (`.jpg`, `.png`)
+
 ## [AI Generated Images](Pictures/README.md)
 
 | Avatar Images | Avatar Slideshow |

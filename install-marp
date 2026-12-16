@@ -1,0 +1,17 @@
+#!/bin/bash
+
+have_npm=$(type -p npm)
+if [ "${have_npm}" ]; then
+  echo "Installing Marp with 'npm install -g @marp-team/marp-cli'"
+  npm install -g @marp-team/marp-cli
+else
+  have_brew=$(type -p brew)
+  if [ "${have_brew}" ]; then
+    echo "Installing Marp with 'brew install marp-cli'"
+    brew install marp-cli
+  else
+    echo "Unable to install marp, npm and brew not found."
+    echo "Visit https://marp.app/ and install Marp for your platform."
+    exit 1
+  fi
+fi

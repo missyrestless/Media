@@ -16,6 +16,7 @@ Type 'make' to generate the readme's once the media files are in place.
   - Add audio/mp4 and audio/mp3 media to `Music/Artist_Name_1/` and `Music/Artist_Name_2/` 
   - Add image/jpg media to `Pictures/Model_Name_1/` and `Pictures/Model_Name_2/` 
 - Install [Marp CLI](https://marp.app/)
+  - If you have `npm` or `Homebrew` installed the you can execute the provided [install-marp](install-marp) script
 - Execute `make`
 - Optionally, configure the [Markdown viewer extension](https://chromewebstore.google.com/detail/ckkdlimhmcjmikdlpkmbgfkaikojcbjk)
 - Open [README.md](README.md) with a file URL in your browser

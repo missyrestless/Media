@@ -133,7 +133,6 @@ These image files were all generated using AI.
 - [Emily/Emily_Thunder_Sauna_2.jpg](Emily/Emily_Thunder_Sauna_2.jpg)
 - [Emily/Emily_Thunder_Bed_2.jpg](Emily/Emily_Thunder_Bed_2.jpg)
 - [Emily/Emily_Thunder_Holding.jpg](Emily/Emily_Thunder_Holding.jpg)
-- [Emily/Emily_Profile_2.jpg](Emily/Emily_Profile_2.jpg)
 - [Emily/Emily_Maya_Rug_1.jpg](Emily/Emily_Maya_Rug_1.jpg)
 - [Emily/Emily_Thunder_Sauna_1.jpg](Emily/Emily_Thunder_Sauna_1.jpg)
 - [Emily/Emily_Wheat.jpg](Emily/Emily_Wheat.jpg)

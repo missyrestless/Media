@@ -73,10 +73,6 @@ style: |
 
 ---
 
-![bg contain](./Emily_Profile_2.jpg)
-
----
-
 ![bg contain](./Emily_Maya_Rug_1.jpg)
 
 ---

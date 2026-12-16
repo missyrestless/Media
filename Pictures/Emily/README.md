@@ -64,10 +64,6 @@ These image files of Emily were all generated using AI.
 
 ![./Emily_Thunder_Holding.jpg](./Emily_Thunder_Holding.jpg)
 
-## [./Emily_Profile_2.jpg](./Emily_Profile_2.jpg)
-
-![./Emily_Profile_2.jpg](./Emily_Profile_2.jpg)
-
 ## [./Emily_Maya_Rug_1.jpg](./Emily_Maya_Rug_1.jpg)
 
 ![./Emily_Maya_Rug_1.jpg](./Emily_Maya_Rug_1.jpg)

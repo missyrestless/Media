@@ -30,7 +30,6 @@ do
   [ -d ${avi} ] || continue
   [ "${avi}" == "tmp" ] && continue
   cd ${avi}
-  # echo "<!-- theme: gaia -->" > slides.md
   echo "---" > slides.md
   echo "marp: true" >> slides.md
   echo "transition: dissolve" >> slides.md
@@ -64,17 +63,6 @@ do
   echo "}, 5000);" >> slides.md
   echo "</script>" >> slides.md
 
-  ${MARP} --html --theme ../gaia.scss slides.md -o slides.html
-# 
-# Adding javascript to the generated HTML
-#
-# ${MARP} --bespoke.osc=false --theme ../gaia.scss slides.md -o slides.html
-# AUTO=$(cat << 'EOF'
-# <script defer> setInterval(() => { const isLast = document.querySelector('button[data-bespoke-marp-osc="next"]').disabled; if (isLast) { document.dispatchEvent(new KeyboardEvent("keydown", { key: "Home" })); // Go to first slide } else { document.dispatchEvent(new KeyboardEvent("keydown", { key: "ArrowRight" }) ); // Next slide } }, 5000); // 5 seconds </script>
-# EOF
-# )
-# cp slides.html /tmp/slides_orig.html
-# awk -v text="${AUTO}" '/\/body/ { print text } { print }' slides.html > /tmp/new$$
-# cp /tmp/new$$ slides.html
+  ${MARP} --html --theme ../../gaia.scss slides.md -o slides.html
   cd ..
 done

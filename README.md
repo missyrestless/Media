@@ -40,13 +40,15 @@ as long as you use the supported file types and filename extensions:
 
 - [All AI Generated Videos](Movies/README.md)
 
-| Avatar Folder | Avatar Folder | Avatar Folder |
-| ------------- | ------------- | ------------- |
-| [Maya Videos](Movies/Maya/README.md) | [Daisy Videos](Movies/Daisy/README.md) | [Giorgia Videos](Movies/Giorgia/README.md) |
-| [Sasha Videos](Movies/Sasha/README.md) | [Na Videos](Movies/Na/README.md) | [Suzi Videos](Movies/Suzi/README.md) |
-| [Coco Videos](Movies/Coco/README.md) | [Eirlys Videos](Movies/Eirlys/README.md) | [Violet Videos](Movies/Violet/README.md) |
-| [Sable Videos](Movies/Sable/README.md) | [Summer Videos](Movies/Summer/README.md) | [Emily Videos](Movies/Emily/README.md) |
-| [Elowyn Videos](Movies/Elowyn/README.md) | | |
+| Avatar Videos | Video Slideshow | Avatar Videos | Video Slideshow |
+| ------------- | --------------- | ------------- | --------------- |
+| [Maya Videos](Movies/Maya/README.md) | [Maya Video Slideshow](Movies/Maya/slides.html) | [Daisy Videos](Movies/Daisy/README.md) | [Daisy Video Slideshow](Movies/Daisy/slides.html) |
+| [Giorgia Videos](Movies/Giorgia/README.md) | [Giorgia Video Slideshow](Movies/Giorgia/slides.html) | [Sasha Videos](Movies/Sasha/README.md) | [Sasha Video Slideshow](Movies/Sasha/slides.html) |
+| [Na Videos](Movies/Na/README.md) | [Na Video Slideshow](Movies/Na/slides.html) | [Suzi Videos](Movies/Suzi/README.md) | [Suzi Video Slideshow](Movies/Suzi/slides.html) |
+| [Coco Videos](Movies/Coco/README.md) | [Coco Video Slideshow](Movies/Coco/slides.html) | [Eirlys Videos](Movies/Eirlys/README.md) | [Eirlys Video Slideshow](Movies/Eirlys/slides.html) |
+| [Violet Videos](Movies/Violet/README.md) | [Violet Video Slideshow](Movies/Violet/slides.html) | [Sable Videos](Movies/Sable/README.md) | [Sable Video Slideshow](Movies/Sable/slides.html) |
+| [Summer Videos](Movies/Summer/README.md) | [Summer Video Slideshow](Movies/Summer/slides.html) | [Emily Videos](Movies/Emily/README.md) | [Emily Video Slideshow](Movies/Emily/slides.html) |
+| [Elowyn Videos](Movies/Elowyn/README.md) | [Elowyn Video Slideshow](Movies/Elowyn/slides.html) | | |
 
 
 ## [AI Generated Images](Pictures/README.md)

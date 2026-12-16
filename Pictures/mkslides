@@ -30,19 +30,7 @@ do
   [ -d ${avi} ] || continue
   [ "${avi}" == "tmp" ] && continue
   cd ${avi}
-  echo "---" > slides.md
-  echo "marp: true" >> slides.md
-  echo "transition: dissolve" >> slides.md
-  echo "style: |" >> slides.md
-  echo "  @keyframes marp-transition-dissolve {" >> slides.md
-  echo "    from {" >> slides.md
-  echo "      opacity: 1;" >> slides.md
-  echo "      --marp-transition-duration: 1s;" >> slides.md
-  echo "    }" >> slides.md
-  echo "    to {" >> slides.md
-  echo "      opacity: 0;" >> slides.md
-  echo "    }" >> slides.md
-  echo "  }" >> slides.md
+  cp ../pre.md slides.md
 
   find . -type f \
     \( -name "*.png" -o -name "*.jpg" \) | while read j
@@ -52,16 +40,8 @@ do
     echo "![bg contain]($j)" >> slides.md
     echo "" >> slides.md
   done
-# 
-# Adding javascript to the markdown
-#
-  echo "<script>" >> slides.md
-  echo "setInterval(() => {" >> slides.md
-  echo "  const nextBtn = document.querySelector('button[data-bespoke-marp-osc="next"]');" >> slides.md
-  echo "  const targetKey = nextBtn && nextBtn.disabled ? 'Home' : 'ArrowRight';" >> slides.md
-  echo "  document.dispatchEvent(new KeyboardEvent('keydown', { key: targetKey }));" >> slides.md
-  echo "}, 9000);" >> slides.md
-  echo "</script>" >> slides.md
+
+  cat ../../autoplay.js | sed -e "s/30000/9000/" >> slides.md
 
   ${MARP} --html --theme ../../gaia.scss slides.md -o slides.html
   cd ..

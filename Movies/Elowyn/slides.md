@@ -13,6 +13,18 @@ style: |
   }
 ---
 
+<style>
+section video {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+</style>
+
 <video src="./Elowyn_Thunder_Pond.mp4" controls autoplay loop></video>
 
 ---

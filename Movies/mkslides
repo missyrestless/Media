@@ -29,79 +29,23 @@ for avi in *
 do
   [ -d ${avi} ] || continue
   [ "${avi}" == "tmp" ] && continue
+  first=1
   cd ${avi}
-  echo "---" > slides.md
-  echo "marp: true" >> slides.md
-  echo "transition: dissolve" >> slides.md
-  echo "style: |" >> slides.md
-  echo "  @keyframes marp-transition-dissolve {" >> slides.md
-  echo "    from {" >> slides.md
-  echo "      opacity: 1;" >> slides.md
-  echo "      --marp-transition-duration: 1s;" >> slides.md
-  echo "    }" >> slides.md
-  echo "    to {" >> slides.md
-  echo "      opacity: 0;" >> slides.md
-  echo "    }" >> slides.md
-  echo "  }" >> slides.md
 
-  find . -type f -name "*.mp4" | while read j
-  do
-    echo "---" >> slides.md
+  cp ../pre.md slides.md
+
+  while IFS= read -r j; do
+    [ "${first}" ] || echo "---" >> slides.md
+    first=
     echo "" >> slides.md
     echo "<video src=\"$j\" controls autoplay loop></video>" >> slides.md
     echo "" >> slides.md
-  done
-# 
-# Adding javascript to the markdown
-#
-  echo "<script>" >> slides.md
-  echo "setInterval(() => {" >> slides.md
-  echo "  const nextBtn = document.querySelector('button[data-bespoke-marp-osc="next"]');" >> slides.md
-  echo "  const targetKey = nextBtn && nextBtn.disabled ? 'Home' : 'ArrowRight';" >> slides.md
-  echo "  document.dispatchEvent(new KeyboardEvent('keydown', { key: targetKey }));" >> slides.md
-  echo "}, 30000);" >> slides.md
-  echo "</script>" >> slides.md
+  done < <(find . -type f -name "*.mp4")
+ 
+  cat ../../autoplay.js >> slides.md
   echo "" >> slides.md
+  cat ../../audio.js >> slides.md
 
-  echo "<script>" >> slides.md
-  echo "document.addEventListener('DOMContentLoaded', () => {" >> slides.md
-  echo "  const syncVideos = () => {" >> slides.md
-  echo "    const sections = document.querySelectorAll('section');" >> slides.md
-  echo "    const currentHash = window.location.hash.replace('#', '');" >> slides.md
-
-  echo "    sections.forEach((section, index) => {" >> slides.md
-  echo "      const isHashMatch = currentHash === String(index + 1) || (currentHash === '' && index === 0);" >> slides.md
-  echo "      const isBespokeActive =" >> slides.md
-  echo "        section.getAttribute('data-bespoke-view') === 'active' ||" >> slides.md
-  echo "        section.getAttribute('aria-hidden') === 'false';" >> slides.md
-
-  echo "      const hasBespokeAttrs =" >> slides.md
-  echo "        section.hasAttribute('data-bespoke-view') || section.hasAttribute('aria-hidden');" >> slides.md
-  echo "      const isVisible = hasBespokeAttrs ? isBespokeActive : isHashMatch;" >> slides.md
-
-  echo "      section.querySelectorAll('video').forEach((video) => {" >> slides.md
-  echo "        if (!isVisible) {" >> slides.md
-  echo "          video.pause();" >> slides.md
-  echo "          video.currentTime = 0;" >> slides.md
-  echo "        } else if (video.hasAttribute('autoplay')) {" >> slides.md
-  echo "          video.play().catch(() => {});" >> slides.md
-  echo "        }" >> slides.md
-  echo "      });" >> slides.md
-  echo "    });" >> slides.md
-  echo "  };" >> slides.md
-
-  echo "  window.addEventListener('hashchange', syncVideos);" >> slides.md
-
-  echo "  const observer = new MutationObserver(syncVideos);" >> slides.md
-  echo "  observer.observe(document.body, {" >> slides.md
-  echo "    attributes: true," >> slides.md
-  echo "    subtree: true," >> slides.md
-  echo "    attributeFilter: ['data-bespoke-view', 'aria-hidden', 'class']," >> slides.md
-  echo "  });" >> slides.md
-
-  echo "  syncVideos();" >> slides.md
-  echo "});" >> slides.md
-  echo "</script>" >> slides.md
 
   ${MARP} --html --theme ../../gaia.scss slides.md -o slides.html
   cd ..

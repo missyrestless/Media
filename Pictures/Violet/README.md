@@ -52,6 +52,10 @@ These image files of Violet were all generated using AI.
 
 ![./Violet_Sexy_Slip.jpg](./Violet_Sexy_Slip.jpg)
 
+## [./Violet_Johnny_Holding.jpg](./Violet_Johnny_Holding.jpg)
+
+![./Violet_Johnny_Holding.jpg](./Violet_Johnny_Holding.jpg)
+
 ## [./Violet_Naked_Lake.jpg](./Violet_Naked_Lake.jpg)
 
 ![./Violet_Naked_Lake.jpg](./Violet_Naked_Lake.jpg)

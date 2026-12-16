@@ -61,6 +61,10 @@ style: |
 
 ---
 
+![bg contain](./Violet_Johnny_Holding.jpg)
+
+---
+
 ![bg contain](./Violet_Naked_Lake.jpg)
 
 ---

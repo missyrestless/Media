@@ -16,6 +16,10 @@ These image files of Suzi were all generated using AI.
 
 ![./Suzi_Bed_Pussy.jpg](./Suzi_Bed_Pussy.jpg)
 
+## [./Suzi_Coffee_Railing.jpg](./Suzi_Coffee_Railing.jpg)
+
+![./Suzi_Coffee_Railing.jpg](./Suzi_Coffee_Railing.jpg)
+
 ## [./Suzi_Tattoo_Barn.jpg](./Suzi_Tattoo_Barn.jpg)
 
 ![./Suzi_Tattoo_Barn.jpg](./Suzi_Tattoo_Barn.jpg)

@@ -20,6 +20,7 @@ do
   [ "${avi}" == "tmp" ] && continue
   echo "## [${avi}](${avi}/README.md)" >> README.md
   echo "" >> README.md
+  echo "- [${avi} Video Slideshow](${avi}/slides.html)" >> README.md
   find ${avi} -type f -name "*.mp4" | while read i
   do
     echo "- [$i]($i)" >> README.md

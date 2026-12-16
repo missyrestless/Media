@@ -25,6 +25,10 @@ style: |
 
 ---
 
+![bg contain](./Suzi_Coffee_Railing.jpg)
+
+---
+
 ![bg contain](./Suzi_Tattoo_Barn.jpg)
 
 ---

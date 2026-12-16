@@ -1,4 +1,5 @@
 all: clean
+	Movies/mkslides
 	Pictures/mkslides
 	./mkreadmes
 

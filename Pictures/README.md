@@ -357,6 +357,7 @@ These image files were all generated using AI.
 - [Suzi/Suzi_Grotto_Walk.jpg](Suzi/Suzi_Grotto_Walk.jpg)
 - [Suzi/Suzi_Bed_Curl.jpg](Suzi/Suzi_Bed_Curl.jpg)
 - [Suzi/Suzi_Bed_Pussy.jpg](Suzi/Suzi_Bed_Pussy.jpg)
+- [Suzi/Suzi_Coffee_Railing.jpg](Suzi/Suzi_Coffee_Railing.jpg)
 - [Suzi/Suzi_Tattoo_Barn.jpg](Suzi/Suzi_Tattoo_Barn.jpg)
 - [Suzi/Suzi_Dressing.jpg](Suzi/Suzi_Dressing.jpg)
 - [Suzi/Suzi_Ronnie_Deck.jpg](Suzi/Suzi_Ronnie_Deck.jpg)

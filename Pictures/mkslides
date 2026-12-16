@@ -25,6 +25,21 @@ else
   fi
 fi
 
+cp pre.md slides.md
+
+find . -type f \
+  \( -name "*.png" -o -name "*.jpg" \) | while read j
+do
+  echo "---" >> slides.md
+  echo "" >> slides.md
+  echo "![bg contain]($j)" >> slides.md
+  echo "" >> slides.md
+done
+
+cat ../autoplay.js | sed -e "s/30000/9000/" >> slides.md
+
+${MARP} --html --theme ../gaia.scss slides.md -o slides.html
+
 for avi in *
 do
   [ -d ${avi} ] || continue

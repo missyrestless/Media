@@ -2,6 +2,8 @@
 
 These image files were all generated using AI.
 
+## [Slideshow of All Images](slides.html)
+
 ## [Aria](Aria/README.md)
 
 - [Aria Slideshow](Aria/slides.html)

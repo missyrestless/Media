@@ -12,7 +12,8 @@ cd "${SCRIPT_PATH}"
 echo "# AI Generated Images" > README.md
 echo "" >> README.md
 echo "These image files were all generated using AI." >> README.md
-
+echo "" >> README.md
+echo "## [Slideshow of All Images](slides.html)" >> README.md
 echo "" >> README.md
 for avi in *
 do

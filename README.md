@@ -71,6 +71,7 @@ The images, videos, and audio files were all generated using AI.
 ## [AI Generated Video](Movies/README.md)
 
 - [All AI Generated Videos](Movies/README.md)
+- [Slideshow of All Videos](Movies/slides.html)
 
 | Avatar Videos | Video Slideshow | Avatar Videos | Video Slideshow |
 | ------------- | --------------- | ------------- | --------------- |
@@ -86,6 +87,7 @@ The images, videos, and audio files were all generated using AI.
 ## [AI Generated Images](Pictures/README.md)
 
 - [All AI Generated Images](Pictures/README.md)
+- [Slideshow of All Images](Pictures/slides.html)
 
 | Avatar Images | Avatar Slideshow | Avatar Images | Avatar Slideshow |
 | ------------- | ---------------- | ------------- | ---------------- |

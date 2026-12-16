@@ -2,6 +2,8 @@
 
 These video files were all generated using AI.
 
+## [Slideshow of All Videos](slides.html)
+
 ## [Coco](Coco/README.md)
 
 - [Coco Video Slideshow](Coco/slides.html)

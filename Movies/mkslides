@@ -25,6 +25,24 @@ else
   fi
 fi
 
+cp pre.md slides.md
+cat style.js >> slides.md
+
+first=1
+while IFS= read -r j; do
+  [ "${first}" ] || echo "---" >> slides.md
+  first=
+  echo "" >> slides.md
+  echo "<video src=\"$j\" controls autoplay loop></video>" >> slides.md
+  echo "" >> slides.md
+done < <(find . -type f -name "*.mp4")
+ 
+cat ../autoplay.js >> slides.md
+echo "" >> slides.md
+cat ../audio.js >> slides.md
+
+${MARP} --html --theme ../gaia.scss slides.md -o slides.html
+
 for avi in *
 do
   [ -d ${avi} ] || continue
@@ -46,7 +64,6 @@ do
   cat ../../autoplay.js >> slides.md
   echo "" >> slides.md
   cat ../../audio.js >> slides.md
-
 
   ${MARP} --html --theme ../../gaia.scss slides.md -o slides.html
   cd ..

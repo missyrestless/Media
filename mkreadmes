@@ -56,6 +56,7 @@ echo "" >> README.md
 echo "## [AI Generated Video](Movies/README.md)" >> README.md
 echo "" >> README.md
 echo "- [All AI Generated Videos](Movies/README.md)" >> README.md
+echo "- [Slideshow of All Videos](Movies/slides.html)" >> README.md
 echo "" >> README.md
 echo "| Avatar Videos | Video Slideshow | Avatar Videos | Video Slideshow |" >> README.md
 echo "| ------------- | --------------- | ------------- | --------------- |" >> README.md
@@ -80,6 +81,7 @@ echo "" >> README.md
 echo "## [AI Generated Images](Pictures/README.md)" >> README.md
 echo "" >> README.md
 echo "- [All AI Generated Images](Pictures/README.md)" >> README.md
+echo "- [Slideshow of All Images](Pictures/slides.html)" >> README.md
 echo "" >> README.md
 echo "| Avatar Images | Avatar Slideshow | Avatar Images | Avatar Slideshow |" >> README.md
 echo "| ------------- | ---------------- | ------------- | ---------------- |" >> README.md

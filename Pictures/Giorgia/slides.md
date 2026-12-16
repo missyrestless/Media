@@ -41,6 +41,18 @@ style: |
 
 ---
 
+![bg contain](./Giorgia_Thunder_Sauna_1.jpg)
+
+---
+
+![bg contain](./Giorgia_Thunder_Sauna_2.jpg)
+
+---
+
+![bg contain](./Giorgia_Thunder_Sauna_PG.jpg)
+
+---
+
 ![bg contain](./Giorgia_Suzi_Sauna.jpg)
 
 ---

@@ -52,6 +52,10 @@ These image files of Emily were all generated using AI.
 
 ![./Emily_Maya_Rug_2.jpg](./Emily_Maya_Rug_2.jpg)
 
+## [./Emily_Thunder_Sauna_2.jpg](./Emily_Thunder_Sauna_2.jpg)
+
+![./Emily_Thunder_Sauna_2.jpg](./Emily_Thunder_Sauna_2.jpg)
+
 ## [./Emily_Thunder_Bed_2.jpg](./Emily_Thunder_Bed_2.jpg)
 
 ![./Emily_Thunder_Bed_2.jpg](./Emily_Thunder_Bed_2.jpg)
@@ -67,6 +71,10 @@ These image files of Emily were all generated using AI.
 ## [./Emily_Maya_Rug_1.jpg](./Emily_Maya_Rug_1.jpg)
 
 ![./Emily_Maya_Rug_1.jpg](./Emily_Maya_Rug_1.jpg)
+
+## [./Emily_Thunder_Sauna_1.jpg](./Emily_Thunder_Sauna_1.jpg)
+
+![./Emily_Thunder_Sauna_1.jpg](./Emily_Thunder_Sauna_1.jpg)
 
 ## [./Emily_Wheat.jpg](./Emily_Wheat.jpg)
 
@@ -87,6 +95,10 @@ These image files of Emily were all generated using AI.
 ## [./Emily_Bed_PG.jpg](./Emily_Bed_PG.jpg)
 
 ![./Emily_Bed_PG.jpg](./Emily_Bed_PG.jpg)
+
+## [./Emily_Thunder_Kneeling.jpg](./Emily_Thunder_Kneeling.jpg)
+
+![./Emily_Thunder_Kneeling.jpg](./Emily_Thunder_Kneeling.jpg)
 
 ## [./Emily_Robe_Mirror.jpg](./Emily_Robe_Mirror.jpg)
 
@@ -115,4 +127,8 @@ These image files of Emily were all generated using AI.
 ## [./Emily_Couch_Peek.jpg](./Emily_Couch_Peek.jpg)
 
 ![./Emily_Couch_Peek.jpg](./Emily_Couch_Peek.jpg)
+
+## [./Emily_Thunder_Sauna_Good.jpg](./Emily_Thunder_Sauna_Good.jpg)
+
+![./Emily_Thunder_Sauna_Good.jpg](./Emily_Thunder_Sauna_Good.jpg)
 

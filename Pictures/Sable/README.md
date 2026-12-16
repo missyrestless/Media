@@ -8,6 +8,10 @@ These image files of Sable were all generated using AI.
 
 ![./Sable_Bar_Drink.jpg](./Sable_Bar_Drink.jpg)
 
+## [./Sable_Thunder_Shower_Stand.jpg](./Sable_Thunder_Shower_Stand.jpg)
+
+![./Sable_Thunder_Shower_Stand.jpg](./Sable_Thunder_Shower_Stand.jpg)
+
 ## [./Sable_Thunder_Hottub_3.jpg](./Sable_Thunder_Hottub_3.jpg)
 
 ![./Sable_Thunder_Hottub_3.jpg](./Sable_Thunder_Hottub_3.jpg)

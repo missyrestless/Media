@@ -32,6 +32,18 @@ These image files of Giorgia were all generated using AI.
 
 ![./Giorgia_Thunder_Fireplace.jpg](./Giorgia_Thunder_Fireplace.jpg)
 
+## [./Giorgia_Thunder_Sauna_1.jpg](./Giorgia_Thunder_Sauna_1.jpg)
+
+![./Giorgia_Thunder_Sauna_1.jpg](./Giorgia_Thunder_Sauna_1.jpg)
+
+## [./Giorgia_Thunder_Sauna_2.jpg](./Giorgia_Thunder_Sauna_2.jpg)
+
+![./Giorgia_Thunder_Sauna_2.jpg](./Giorgia_Thunder_Sauna_2.jpg)
+
+## [./Giorgia_Thunder_Sauna_PG.jpg](./Giorgia_Thunder_Sauna_PG.jpg)
+
+![./Giorgia_Thunder_Sauna_PG.jpg](./Giorgia_Thunder_Sauna_PG.jpg)
+
 ## [./Giorgia_Suzi_Sauna.jpg](./Giorgia_Suzi_Sauna.jpg)
 
 ![./Giorgia_Suzi_Sauna.jpg](./Giorgia_Suzi_Sauna.jpg)

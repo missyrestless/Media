@@ -61,6 +61,10 @@ style: |
 
 ---
 
+![bg contain](./Emily_Thunder_Sauna_2.jpg)
+
+---
+
 ![bg contain](./Emily_Thunder_Bed_2.jpg)
 
 ---
@@ -74,6 +78,10 @@ style: |
 ---
 
 ![bg contain](./Emily_Maya_Rug_1.jpg)
+
+---
+
+![bg contain](./Emily_Thunder_Sauna_1.jpg)
 
 ---
 
@@ -94,6 +102,10 @@ style: |
 ---
 
 ![bg contain](./Emily_Bed_PG.jpg)
+
+---
+
+![bg contain](./Emily_Thunder_Kneeling.jpg)
 
 ---
 
@@ -122,6 +134,10 @@ style: |
 ---
 
 ![bg contain](./Emily_Couch_Peek.jpg)
+
+---
+
+![bg contain](./Emily_Thunder_Sauna_Good.jpg)
 
 <script>
 setInterval(() => {

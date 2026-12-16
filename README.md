@@ -64,8 +64,7 @@ as long as you use the supported file types and filename extensions:
 | [Coco Images](Pictures/Coco/README.md) | [Coco Slideshow](Pictures/Coco/slides.html) | [Eirlys Images](Pictures/Eirlys/README.md) | [Eirlys Slideshow](Pictures/Eirlys/slides.html) |
 | [Aria Images](Pictures/Aria/README.md) | [Aria Slideshow](Pictures/Aria/slides.html) | [Violet Images](Pictures/Violet/README.md) | [Violet Slideshow](Pictures/Violet/slides.html) |
 | [Sable Images](Pictures/Sable/README.md) | [Sable Slideshow](Pictures/Sable/slides.html) | [Avatars Images](Pictures/Avatars/README.md) | [Avatars Slideshow](Pictures/Avatars/slides.html) |
-| [Summer Images](Pictures/Summer/README.md) | [Summer Slideshow](Pictures/Summer/slides.html) | [tmp Images](Pictures/tmp/README.md) | [tmp Slideshow](Pictures/tmp/slides.html) |
-| [Heidi Images](Pictures/Heidi/README.md) | [Heidi Slideshow](Pictures/Heidi/slides.html) | [Josie Images](Pictures/Josie/README.md) | [Josie Slideshow](Pictures/Josie/slides.html) |
-| [Emily Images](Pictures/Emily/README.md) | [Emily Slideshow](Pictures/Emily/slides.html) | [Elowyn Images](Pictures/Elowyn/README.md) | [Elowyn Slideshow](Pictures/Elowyn/slides.html) |
-| [Thunder Images](Pictures/Thunder/README.md) | [Thunder Slideshow](Pictures/Thunder/slides.html) | | |
+| [Summer Images](Pictures/Summer/README.md) | [Summer Slideshow](Pictures/Summer/slides.html) | [Heidi Images](Pictures/Heidi/README.md) | [Heidi Slideshow](Pictures/Heidi/slides.html) |
+| [Josie Images](Pictures/Josie/README.md) | [Josie Slideshow](Pictures/Josie/slides.html) | [Emily Images](Pictures/Emily/README.md) | [Emily Slideshow](Pictures/Emily/slides.html) |
+| [Elowyn Images](Pictures/Elowyn/README.md) | [Elowyn Slideshow](Pictures/Elowyn/slides.html) | [Thunder Images](Pictures/Thunder/README.md) | [Thunder Slideshow](Pictures/Thunder/slides.html) |
 

@@ -66,6 +66,7 @@ tar cf - ${PRODUCT}/LICENSE ${PRODUCT}/VERSION \
          ${PRODUCT}/Pictures/pre.md \
          ${PRODUCT}/Movies/mkslides \
          ${PRODUCT}/Movies/mkreadme \
+         ${PRODUCT}/Movies/style.js \
          ${PRODUCT}/Movies/pre.md | gzip -9 > ${PRODUCT}/${PRODUCT}-${VERSION}.tar.gz
 
 cd "${SCRIPT_PATH}"

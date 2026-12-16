@@ -1,17 +1,12 @@
 # Media Web Framework
 
-This repository holds the framework used to generate readme documents for a hierarchy
-of media files. The media are not contained in this repo, just the scripts and readme's.
+This repository holds the framework used to generate HTML documents and
+slideshows for a hierarchy of media files. The media are not contained in this
+repository, only the Bash scripts, CSS, JavaScript, and example generated HTML.
 
 Type 'make' to generate the readme's once the media files are in place.
 
-These images, videos, and audio files were all generated using AI.
-
-- [Images](Pictures/README.md)
-- [Videos](Movies/README.md)
-- [Music](Music/README.md)
-
-<img alt="Emily Maya Rug PG" src="Pictures/Emily/Emily_Maya_Rug_PG.jpg" />
+<img alt="Emily_Maya_Rug_PG" src="https://github.com/user-attachments/assets/d7e4da1f-859e-4347-a36d-9dd04e4a26c6" />
 
 ## Setup and Usage
 
@@ -34,7 +29,7 @@ as long as you use the supported file types and filename extensions:
 
 The default Marp slideshow does not auto play, manual clicks are required to move to the
 next or previous slide. To add auto play to a Marp slideshow, a `<script>` is embedded
-in the generated HTML. The script details can be found in [autoplay.js](autoplay.js).
+in the generated HTML. The script details can be found in [JavaScript.md](JavaScript.md).
 
 ### Overlapping audio in video slideshows
 
@@ -44,7 +39,22 @@ videos (or clips you started earlier) can overlap and keep playing audio in the 
 
 In order to avoid overlapping audio in video slideshows, a `<script>` is embedded in the
 HTML to pause off-slide videos on navigation. When the hash/slide changes, videos outside
-the currently visible slide are paused. The script details are in [audio.js](audio.js).
+the currently visible slide are paused. The script details are in [JavaScript.md](JavaScript.md).
+
+## Example Generated HTML and Slideshows
+
+After following the setup procedure described above and running `make`,
+HTML documents and slideshows will be generated using the media files
+located in the `Music`, `Movies`, and `Pictures` folders. The resulting
+file and folder structure will be suitable for local access via `file:///`
+URLs or ready for upload to a website.
+
+Below is an example HTML/Slideshow output from the Media Web Framework.
+The images, videos, and audio files were all generated using AI.
+
+- [Images](Pictures/README.md)
+- [Videos](Movies/README.md)
+- [Music](Music/README.md)
 
 ## [AI Generated Music](Music/README.md)
 

@@ -59,7 +59,7 @@ do
   echo "  const nextBtn = document.querySelector('button[data-bespoke-marp-osc="next"]');" >> slides.md
   echo "  const targetKey = nextBtn && nextBtn.disabled ? 'Home' : 'ArrowRight';" >> slides.md
   echo "  document.dispatchEvent(new KeyboardEvent('keydown', { key: targetKey }));" >> slides.md
-  echo "}, 24000);" >> slides.md
+  echo "}, 30000);" >> slides.md
   echo "</script>" >> slides.md
   echo "" >> slides.md
 

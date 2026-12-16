@@ -32,10 +32,9 @@ as long as you use the supported file types and filename extensions:
 
 ### Auto play Marp slideshows
 
-The default Marp slideshow does not auto play, manual clicks are required to move
-to the next or previous slide. To add auto play to a Marp slideshow, a `<script>`
-is embedded in the generated HTML. The script details can be found in both
-[Movies/mkslides](Movies/mkslides) and [Pictures/mkslides](Pictures/mkslides).
+The default Marp slideshow does not auto play, manual clicks are required to move to the
+next or previous slide. To add auto play to a Marp slideshow, a `<script>` is embedded
+in the generated HTML. The script details can be found in [autoplay.js](autoplay.js).
 
 ### Overlapping audio in video slideshows
 
@@ -45,7 +44,7 @@ videos (or clips you started earlier) can overlap and keep playing audio in the 
 
 In order to avoid overlapping audio in video slideshows, a `<script>` is embedded in the
 HTML to pause off-slide videos on navigation. When the hash/slide changes, videos outside
-the currently visible slide are paused. The script details are in [Movies/mkslides](Movies/mkslides).
+the currently visible slide are paused. The script details are in [audio.js](audio.js).
 
 ## [AI Generated Music](Music/README.md)
 

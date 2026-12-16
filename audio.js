@@ -1,0 +1,33 @@
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const syncVideos = () => {
+    const sections = document.querySelectorAll('section');
+    const currentHash = window.location.hash.replace('#', '');
+    sections.forEach((section, index) => {
+      const isHashMatch = currentHash === String(index + 1) || (currentHash === '' && index === 0);
+      const isBespokeActive =
+        section.getAttribute('data-bespoke-view') === 'active' ||
+        section.getAttribute('aria-hidden') === 'false';
+      const hasBespokeAttrs =
+        section.hasAttribute('data-bespoke-view') || section.hasAttribute('aria-hidden');
+      const isVisible = hasBespokeAttrs ? isBespokeActive : isHashMatch;
+      section.querySelectorAll('video').forEach((video) => {
+        if (!isVisible) {
+          video.pause();
+          video.currentTime = 0;
+        } else if (video.hasAttribute('autoplay')) {
+          video.play().catch(() => {});
+        }
+      });
+    });
+  };
+  window.addEventListener('hashchange', syncVideos);
+  const observer = new MutationObserver(syncVideos);
+  observer.observe(document.body, {
+    attributes: true,
+    subtree: true,
+    attributeFilter: ['data-bespoke-view', 'aria-hidden', 'class'],
+  });
+  syncVideos();
+});
+</script>

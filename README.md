@@ -1,4 +1,4 @@
-# AI Generated Media
+# Media Web Framework
 
 This repository holds the framework used to generate readme documents for a hierarchy
 of media files. The media are not contained in this repo, just the scripts and readme's.
@@ -27,6 +27,25 @@ as long as you use the supported file types and filename extensions:
 - Audio  (`.mp3`, `.mp4`, `.wav`)
 - Video  (`.mp4`)
 - Images (`.jpg`, `.png`)
+
+## Implementation Details
+
+### Auto play Marp slideshows
+
+The default Marp slideshow does not auto play, manual clicks are required to move
+to the next or previous slide. To add auto play to a Marp slideshow, a `<script>`
+is embedded in the generated HTML. The script details can be found in both
+[Movies/mkslides](Movies/mkslides) and [Pictures/mkslides](Pictures/mkslides).
+
+### Overlapping audio in video slideshows
+
+In Marp HTML decks, all slides live in the same document, so embedded `<video>` tags
+don't automatically pause or mute when you move to another slide — meaning autoplay
+videos (or clips you started earlier) can overlap and keep playing audio in the background.
+
+In order to avoid overlapping audio in video slideshows, a `<script>` is embedded in the
+HTML to pause off-slide videos on navigation. When the hash/slide changes, videos outside
+the currently visible slide are paused. The script details are in [Movies/mkslides](Movies/mkslides).
 
 ## [AI Generated Music](Music/README.md)
 

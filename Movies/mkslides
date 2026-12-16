@@ -33,6 +33,7 @@ do
   cd ${avi}
 
   cp ../pre.md slides.md
+  cat ../style.js >> slides.md
 
   while IFS= read -r j; do
     [ "${first}" ] || echo "---" >> slides.md

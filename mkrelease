@@ -57,7 +57,7 @@ tar cf - ${PRODUCT}/LICENSE ${PRODUCT}/VERSION \
          ${PRODUCT}/audio.js \
          ${PRODUCT}/autoplay.js \
          ${PRODUCT}/gaia.scss \
-         ${PRODUCT}/JavaScript.md \
+         ${PRODUCT}/Enhancements.md \
          ${PRODUCT}/Makefile \
          ${PRODUCT}/preamble \
          ${PRODUCT}/Music/mkreadme \

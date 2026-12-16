@@ -2,7 +2,7 @@
 
 This repository holds the framework used to generate HTML documents and
 slideshows for a hierarchy of media files. The media are not contained in this
-repository, only the Bash scripts, CSS, JavaScript, and example generated HTML.
+repository, only the Bash scripts, CSS, YAML, JavaScript, and example generated HTML.
 
 Type 'make' to generate the readme's once the media files are in place.
 
@@ -10,10 +10,14 @@ Type 'make' to generate the readme's once the media files are in place.
 
 ## Setup and Usage
 
-- Add audio, video, and images to the `Music`, `Movies`, and `Pictures` folders
+- Clone this repository or download the latest release and extract the compressed tar archive
+- Add audio, video, and images to subfolders in the `Music`, `Movies`, and `Pictures` folders. For example:
+  - Add video/mp4 media to `Movies/Model_Name_1/` and `Movies/Model_Name_2/` 
+  - Add audio/mp4 and audio/mp3 media to `Music/Artist_Name_1/` and `Music/Artist_Name_2/` 
+  - Add image/jpg media to `Pictures/Model_Name_1/` and `Pictures/Model_Name_2/` 
 - Install [Marp CLI](https://marp.app/)
 - Execute `make`
-- Add and configure the [Markdown viewer extension](https://chromewebstore.google.com/detail/ckkdlimhmcjmikdlpkmbgfkaikojcbjk)
+- Optionally, configure the [Markdown viewer extension](https://chromewebstore.google.com/detail/ckkdlimhmcjmikdlpkmbgfkaikojcbjk)
 - Open [README.md](README.md) with a file URL in your browser
 
 I use this framework for my AI generated media but it can be any media you want
@@ -29,7 +33,7 @@ as long as you use the supported file types and filename extensions:
 
 The default Marp slideshow does not auto play, manual clicks are required to move to the
 next or previous slide. To add auto play to a Marp slideshow, a `<script>` is embedded
-in the generated HTML. The script details can be found in [JavaScript.md](JavaScript.md).
+in the generated HTML. The script details can be found in [Enhancements.md](Enhancements.md).
 
 ### Overlapping audio in video slideshows
 
@@ -39,7 +43,7 @@ videos (or clips you started earlier) can overlap and keep playing audio in the 
 
 In order to avoid overlapping audio in video slideshows, a `<script>` is embedded in the
 HTML to pause off-slide videos on navigation. When the hash/slide changes, videos outside
-the currently visible slide are paused. The script details are in [JavaScript.md](JavaScript.md).
+the currently visible slide are paused. The script details are in [Enhancements.md](Enhancements.md).
 
 ## Example Generated HTML and Slideshows
 

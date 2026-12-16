@@ -3,7 +3,10 @@ all: clean
 	Pictures/mkslides
 	./mkreadmes
 
+archive:
+	./mkarchive
+
 clean:
 	rm -f .DS_Store */.DS_Store */*/.DS_Store
 
-.PHONY : all clean
+.PHONY : all archive clean

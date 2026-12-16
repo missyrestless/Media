@@ -1,0 +1,28 @@
+#!/bin/bash
+#
+# mkarchive - create a compressed tar archive of the existing media files
+#             the archive will be created as tmp/MediaArchive-<version>.tar.gz
+
+SCRIPT_PATH="$(
+  cd "$(dirname "$0")"
+  pwd -P
+)"
+have_real=$(type -p realpath)
+[ "${have_real}" ] && SCRIPT_PATH="$(realpath $SCRIPT_PATH)"
+
+cd "${SCRIPT_PATH}"
+
+if [ -f VERSION ]; then
+  source VERSION
+else
+  echo "ERROR: missing VERSION"
+  exit 1
+fi
+
+[ -d tmp ] || mkdir tmp
+rm -f tmp/MediaArchive-${VERSION}.tar.gz
+
+tar cf - Music/*/*.mp3 \
+         Music/*/*.mp4 \
+         Movies/*/*.mp4 \
+         Pictures/*/*.jpg | gzip -9 > tmp/MediaArchive-${VERSION}.tar.gz

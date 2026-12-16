@@ -1,7 +1,7 @@
-# Media Web Framework JavaScript Enhancements
+# Media Web Framework Enhancements
 
-The following JavaScript enhancements to `Marp` generated slideshows
-are included in the Media Web Framework.
+The following CSS, YAML, and JavaScript enhancements to `Marp`
+generated slideshows are included in the Media Web Framework.
 
 ## Autoplay Slideshows
 
@@ -17,6 +17,62 @@ setInterval(() => {
   document.dispatchEvent(new KeyboardEvent('keydown', { key: targetKey }));
 }, 30000);
 </script>
+```
+
+## Avoid Vertical Video Trim in Video Slideshows
+
+To stop `Marp` from vertically trimming or cutting off embedded `<video>` elements,
+constrain the video's height using `max-height` and `object-fit: contain` in CSS.
+
+By default, Marp `<section>` slides have fixed dimensions (such as 1280px by 720px),
+and tall or unstyled `<video>` elements overflow the bottom edge instead of scaling.
+
+This behavior can be avoided by fixing Video Trimming via Global CSS.
+
+Add a `<style>` block at the top of your Markdown file (or inside your custom theme CSS)
+to force videos to stay within the vertical bounds of the slide while preserving aspect ratio:
+
+
+```css
+<style>
+section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+video {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+</style>
+```
+
+## Add a Dissolve Transition Effect Between Slides
+
+`Marp` supports several transition effects between slides. The transition effect
+implemented in this project is a dissolve. The effect is defined in YAML frontmatter
+in the slides' markdown:
+
+```yaml
+---
+marp: true
+transition: dissolve
+style: |
+  @keyframes marp-transition-dissolve {
+    from {
+      opacity: 1;
+      --marp-transition-duration: 1s;
+    }
+    to {
+      opacity: 0;
+    }
+  }
+---
 ```
 
 ## Avoid Overlapping Audio in Video Slideshows

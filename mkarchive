@@ -1,7 +1,7 @@
 #!/bin/bash
 #
-# mkarchive - create a compressed tar archive of the existing media files
-#             the archive will be created as tmp/MediaArchive-<version>.tar.gz
+# mkarchive - create a zip archive of the existing media files
+#             the archive will be created as tmp/MediaArchive-<version>.zip
 
 SCRIPT_PATH="$(
   cd "$(dirname "$0")"
@@ -20,9 +20,11 @@ else
 fi
 
 [ -d tmp ] || mkdir tmp
-rm -f tmp/MediaArchive-${VERSION}.tar.gz
 
-tar cf - Music/*/*.mp3 \
-         Music/*/*.mp4 \
-         Movies/*/*.mp4 \
-         Pictures/*/*.jpg | gzip -9 > tmp/MediaArchive-${VERSION}.tar.gz
+rm -f tmp/MediaArchive-${VERSION}.zip
+
+zip tmp/MediaArchive-${VERSION}.zip \
+    Music/*/*.mp3 \
+    Music/*/*.mp4 \
+    Movies/*/*.mp4 \
+    Pictures/*/*.jpg

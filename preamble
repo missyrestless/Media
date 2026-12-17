@@ -18,7 +18,8 @@ Type 'make' to generate the readme's once the media files are in place.
 - Install [Marp CLI](https://marp.app/)
   - If you have `npm` or `Homebrew` installed the you can execute the provided [install-marp](install-marp) script
 - Execute `make`
-- Optionally, configure the [Markdown viewer extension](https://chromewebstore.google.com/detail/ckkdlimhmcjmikdlpkmbgfkaikojcbjk)
+- Install and configure the [Markdown viewer extension](https://chromewebstore.google.com/detail/ckkdlimhmcjmikdlpkmbgfkaikojcbjk)
+  - Allow access to file URLs
 - Open [README.md](README.md) with a file URL in your browser
 
 I use this framework for my AI generated media but it can be any media you want

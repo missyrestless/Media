@@ -52,22 +52,23 @@ make
 
 PRODUCT=$(basename "${SCRIPT_PATH}")
 cd ..
-tar cf - ${PRODUCT}/LICENSE ${PRODUCT}/VERSION \
-         ${PRODUCT}/mkreadmes \
-         ${PRODUCT}/audio.js \
-         ${PRODUCT}/autoplay.js \
-         ${PRODUCT}/gaia.scss \
-         ${PRODUCT}/Enhancements.md \
-         ${PRODUCT}/Makefile \
-         ${PRODUCT}/preamble \
-         ${PRODUCT}/Scripts/Music/mkreadme \
-         ${PRODUCT}/Scripts/Pictures/mkslides \
-         ${PRODUCT}/Scripts/Pictures/mkreadme \
-         ${PRODUCT}/Snippets/Pictures/pre.md \
-         ${PRODUCT}/Scripts/Movies/mkslides \
-         ${PRODUCT}/Scripts/Movies/mkreadme \
-         ${PRODUCT}/Snippets/Movies/style.js \
-         ${PRODUCT}/Snippets/Movies/pre.md | gzip -9 > ${PRODUCT}/${PRODUCT}-${VERSION}.tar.gz
+zip ${PRODUCT}/${PRODUCT}-${VERSION}.zip \
+    ${PRODUCT}/LICENSE ${PRODUCT}/VERSION \
+    ${PRODUCT}/mkreadmes \
+    ${PRODUCT}/audio.js \
+    ${PRODUCT}/autoplay.js \
+    ${PRODUCT}/gaia.scss \
+    ${PRODUCT}/Enhancements.md \
+    ${PRODUCT}/Makefile \
+    ${PRODUCT}/preamble \
+    ${PRODUCT}/Scripts/Music/mkreadme \
+    ${PRODUCT}/Scripts/Pictures/mkslides \
+    ${PRODUCT}/Scripts/Pictures/mkreadme \
+    ${PRODUCT}/Snippets/Pictures/pre.md \
+    ${PRODUCT}/Scripts/Movies/mkslides \
+    ${PRODUCT}/Scripts/Movies/mkreadme \
+    ${PRODUCT}/Snippets/Movies/style.js \
+    ${PRODUCT}/Snippets/Movies/pre.md
 
 cd "${SCRIPT_PATH}"
 
@@ -75,7 +76,7 @@ gh release create v${VERSION} ${DRAFT} \
                   --title "${ANNO}" \
                   --target "${BRANCH}" \
                   --notes-file README.md \
-                  ${PRODUCT}-${VERSION}.tar.gz
+                  ${PRODUCT}-${VERSION}.zip
 
 git fetch --tags origin
-rm -f ${PRODUCT}-${VERSION}.tar.gz
+rm -f ${PRODUCT}-${VERSION}.zip

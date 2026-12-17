@@ -19,6 +19,38 @@ setInterval(() => {
 </script>
 ```
 
+### Video Slideshow Autoplay
+
+For video slideshows the duration of each video slide is set using `ffprobe` to
+determine the length of the video. If the length is less than 30 seconds the
+duration of the slide is set to 30 seconds. If the length is 30 seconds or more
+then the duration of the slide is set to the length of the video.
+
+This dynamic slide duration is accomplished with the following JavaScript:
+
+```js
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const defaultDuration = 30000;
+
+  function scheduleNextSlide() {
+    const activeSlide = document.querySelector('section.bespoke-marp-active') || document.querySelector('section');
+    if (!activeSlide) return;
+
+    const timerTag = activeSlide.querySelector('[data-duration]');
+    const duration = timerTag ? parseInt(timerTag.getAttribute('data-duration'), 10) : defaultDuration;
+
+    setTimeout(() => {
+      document.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowRight', keyCode: 39, which: 39 }));
+      scheduleNextSlide();
+    }, duration);
+  }
+
+  setTimeout(scheduleNextSlide, 500);
+});
+</script>
+```
+
 ## Avoid Vertical Video Trim in Video Slideshows
 
 To stop `Marp` from vertically trimming or cutting off embedded `<video>` elements,

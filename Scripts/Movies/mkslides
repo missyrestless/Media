@@ -27,19 +27,36 @@ else
   fi
 fi
 
+getlen() {
+  secs=$(ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 $1)
+  # Round to the nearest integer millisecond
+  ms=$(awk "BEGIN {printf \"%.0f\", ${secs} * 1000}")
+  echo "$ms"
+}
+
 cp ${SCRIPT_PATH}/../../Snippets/Movies/pre.md slides.md
 cat ${SCRIPT_PATH}/../../Snippets/Movies/style.js >> slides.md
 
+have_probe=$(type -p ffprobe)
+deflen=30000
 first=1
 while IFS= read -r j; do
   [ "${first}" ] || echo "---" >> slides.md
   first=
   echo "" >> slides.md
+  if [ "${have_probe}" ]; then
+    duration=$(getlen "$j")
+    [ ${duration} -lt ${deflen} ] && duration=${deflen}
+  else
+    duration=${deflen}
+  fi
+  echo "<span data-duration=\"${duration}\"></span>" >> slides.md
+  echo "" >> slides.md
   echo "<video src=\"$j\" controls autoplay loop></video>" >> slides.md
   echo "" >> slides.md
-done < <(find -L . -type f -name "*.mp4")
+done < <(find -L . -type f \( -name "*.mp4" -o -name "*.m4v" \))
  
-cat ${SCRIPT_PATH}/../../autoplay.js >> slides.md
+cat ${SCRIPT_PATH}/../../duration.js >> slides.md
 echo "" >> slides.md
 cat ${SCRIPT_PATH}/../../audio.js >> slides.md
 
@@ -47,11 +64,11 @@ ${MARP} --html --theme ${SCRIPT_PATH}/../../gaia.scss slides.md -o slides.html
 
 for avi in *
 do
-  [ -d ${avi} ] || continue
+  [ -d "${avi}" ] || continue
   [ "${avi}" == "*" ] && continue
   [ "${avi}" == "tmp" ] && continue
   first=1
-  cd ${avi}
+  cd "${avi}"
 
   cp ${SCRIPT_PATH}/../../Snippets/Movies/pre.md slides.md
   cat ${SCRIPT_PATH}/../../Snippets/Movies/style.js >> slides.md
@@ -60,11 +77,19 @@ do
     [ "${first}" ] || echo "---" >> slides.md
     first=
     echo "" >> slides.md
+    if [ "${have_probe}" ]; then
+      duration=$(getlen "$j")
+      [ ${duration} -lt ${deflen} ] && duration=${deflen}
+    else
+      duration=${deflen}
+    fi
+    echo "<span data-duration=\"${duration}\"></span>" >> slides.md
+    echo "" >> slides.md
     echo "<video src=\"$j\" controls autoplay loop></video>" >> slides.md
     echo "" >> slides.md
-  done < <(find -L . -type f -name "*.mp4")
+  done < <(find -L . -type f \( -name "*.mp4" -o -name "*.m4v" \))
  
-  cat ${SCRIPT_PATH}/../../autoplay.js >> slides.md
+  cat ${SCRIPT_PATH}/../../duration.js >> slides.md
   echo "" >> slides.md
   cat ${SCRIPT_PATH}/../../audio.js >> slides.md
 

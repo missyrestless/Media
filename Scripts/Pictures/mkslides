@@ -44,10 +44,10 @@ ${MARP} --html --theme ${SCRIPT_PATH}/../../gaia.scss slides.md -o slides.html
 
 for avi in *
 do
-  [ -d ${avi} ] || continue
+  [ -d "${avi}" ] || continue
   [ "${avi}" == "*" ] && continue
   [ "${avi}" == "tmp" ] && continue
-  cd ${avi}
+  cd "${avi}"
   cp ${SCRIPT_PATH}/../../Snippets/Pictures/pre.md slides.md
 
   find -L . -type f \

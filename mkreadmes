@@ -41,7 +41,7 @@ while IFS= read -r i; do
   [ "$i" == "Music/tmp" ] && continue
   [ "$i" == "Music" ] && continue
   avi=$(basename "$i")
-  printf "| [${avi} Songs]($i/README.md) " >> README.md
+  printf "| [${avi} Songs](<$i/README.md>) " >> README.md
   ((numcol++))
   [ ${numcol} -eq 3 ] && {
     printf "|\n" >> README.md
@@ -65,7 +65,12 @@ while IFS= read -r i; do
   [ "$i" == "Movies/tmp" ] && continue
   [ "$i" == "Movies" ] && continue
   avi=$(basename "$i")
-  printf "| [${avi} Videos]($i/README.md) | [${avi} Video Slideshow]($i/slides.html) " >> README.md
+  [ "${avi}" == "Thumbs" ] && continue
+  if [ "${avi}" == "Slideshows" ]; then
+    printf "| [Slideshow Videos](<$i/README.md>) |  " >> README.md
+  else
+    printf "| [${avi} Videos](<$i/README.md>) | [${avi} Video Slideshow](<$i/slides.html>) " >> README.md
+  fi
   ((numcol++))
   [ ${numcol} -eq 2 ] && {
     printf "|\n" >> README.md
@@ -90,7 +95,7 @@ while IFS= read -r i; do
   [ "$i" == "Pictures/tmp" ] && continue
   [ "$i" == "Pictures" ] && continue
   avi=$(basename "$i")
-  printf "| [${avi} Images]($i/README.md) | [${avi} Slideshow]($i/slides.html) " >> README.md
+  printf "| [${avi} Images](<$i/README.md>) | [${avi} Slideshow](<$i/slides.html>) " >> README.md
   ((numcol++))
   [ ${numcol} -eq 2 ] && {
     printf "|\n" >> README.md

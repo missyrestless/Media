@@ -3,6 +3,13 @@ Movies/
 Music/
 Pictures/
 
+!Scripts/Movies/
+!Scripts/Music/
+!Scripts/Pictures/
+!Snippets/Movies/
+!Snippets/Music/
+!Snippets/Pictures/
+
 # Add media to repository issues and links to that stored media
 # rather than adding the media with commits to the repository
 *.jpg

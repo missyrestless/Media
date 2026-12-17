@@ -9,4 +9,7 @@ archive:
 clean:
 	rm -f .DS_Store */.DS_Store */*/.DS_Store
 
-.PHONY : all archive clean
+thumbs:
+	Scripts/Movies/mkthumbs
+
+.PHONY : all archive clean thumbs

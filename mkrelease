@@ -57,6 +57,7 @@ zip ${PRODUCT}/${PRODUCT}-${VERSION}.zip \
     ${PRODUCT}/mkreadmes \
     ${PRODUCT}/audio.js \
     ${PRODUCT}/autoplay.js \
+    ${PRODUCT}/duration.js \
     ${PRODUCT}/gaia.scss \
     ${PRODUCT}/Enhancements.md \
     ${PRODUCT}/Makefile \
@@ -65,6 +66,9 @@ zip ${PRODUCT}/${PRODUCT}-${VERSION}.zip \
     ${PRODUCT}/Scripts/Pictures/mkslides \
     ${PRODUCT}/Scripts/Pictures/mkreadme \
     ${PRODUCT}/Snippets/Pictures/pre.md \
+    ${PRODUCT}/Scripts/Movies/getlen \
+    ${PRODUCT}/Scripts/Movies/mkthumbs \
+    ${PRODUCT}/Scripts/Movies/m4v2mp4 \
     ${PRODUCT}/Scripts/Movies/mkslides \
     ${PRODUCT}/Scripts/Movies/mkreadme \
     ${PRODUCT}/Snippets/Movies/style.js \

@@ -18,19 +18,18 @@ echo "These audio files were all generated using AI." >> README.md
 echo "" >> README.md
 for avi in *
 do
-  [ -d ${avi} ] || continue
+  [ -d "${avi}" ] || continue
   [ "${avi}" == "*" ] && continue
   [ "${avi}" == "tmp" ] && continue
-  echo "## [${avi}](${avi}/README.md)" >> README.md
+  echo "## [${avi}](<${avi}/README.md>)" >> README.md
   echo "" >> README.md
-  find -L ${avi} \
-    -type f \
+  find -L "${avi}" -type f \
     \( -name "*.mp4" -o -name "*.wav" -o -name "*.mp3" \) | while read i
   do
-    echo "- [$i]($i)" >> README.md
+    echo "- [$i](<${i}>)" >> README.md
   done
   echo "" >> README.md
-  cd ${avi}
+  cd "${avi}"
   echo "# AI Generated Music by ${avi}" > README.md
   echo "" >> README.md
   echo "These audio files by ${avi} were all generated using AI." >> README.md
@@ -38,7 +37,7 @@ do
   find -L . -type f \
     \( -name "*.mp4" -o -name "*.wav" -o -name "*.mp3" \) | while read j
   do
-    echo "- [$j]($j)" >> README.md
+    echo "- [$j](<${j}>)" >> README.md
   done
   echo "" >> README.md
   cd ..

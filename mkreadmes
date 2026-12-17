@@ -49,7 +49,7 @@ while IFS= read -r i; do
   }
 done < <(find Music -type d)
 close_table ${numcol}
-[ -x Music/mkreadme ] && Music/mkreadme
+[ -x Scripts/Music/mkreadme ] && Scripts/Music/mkreadme
 
 # Table of AI Video models
 echo "" >> README.md
@@ -74,7 +74,7 @@ while IFS= read -r i; do
 done < <(find Movies -type d)
 close_table ${numcol}
 echo "" >> README.md
-[ -x Movies/mkreadme ] && Movies/mkreadme
+[ -x Scripts/Movies/mkreadme ] && Scripts/Movies/mkreadme
 
 # Table of AI Image models
 echo "" >> README.md
@@ -99,4 +99,4 @@ while IFS= read -r i; do
 done < <(find Pictures -type d)
 close_table ${numcol}
 echo "" >> README.md
-[ -x Pictures/mkreadme ] && Pictures/mkreadme
+[ -x Scripts/Pictures/mkreadme ] && Scripts/Pictures/mkreadme

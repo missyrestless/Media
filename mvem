@@ -12,12 +12,9 @@ have_real=$(type -p realpath)
 
 cd "${SCRIPT_PATH}"
 
-for mvem in */mvem
+for mvem in Scripts/*/mvem
 do
-    [ "${mvem}" == "*/mvem" ] && continue
+    [ "${mvem}" == "Scripts/*/mvem" ] && continue
     [ -x "${mvem}" ] || continue
-    folder=$(dirname "${mvem}")
-    cd "${folder}"
-    ./mvem
-    cd ..
+    ${mvem}
 done

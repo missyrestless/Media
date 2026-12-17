@@ -11,12 +11,9 @@ have_real=$(type -p realpath)
 
 cd "${SCRIPT_PATH}"
 
-for summ in */sumem
+for summ in Scripts/*/sumem
 do
-    [ "${summ}" == "*/sumem" ] && continue
+    [ "${summ}" == "Scripts/*/sumem" ] && continue
     [ -x "${summ}" ] || continue
-    folder=$(dirname "${summ}")
-    cd "${folder}"
-    ./sumem
-    cd ..
+    ${summ}
 done

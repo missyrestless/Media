@@ -23,7 +23,7 @@ do
   [ "${avi}" == "tmp" ] && continue
   echo "## [${avi}](${avi}/README.md)" >> README.md
   echo "" >> README.md
-  find ${avi} \
+  find -L ${avi} \
     -type f \
     \( -name "*.mp4" -o -name "*.wav" -o -name "*.mp3" \) | while read i
   do
@@ -35,7 +35,7 @@ do
   echo "" >> README.md
   echo "These audio files by ${avi} were all generated using AI." >> README.md
   echo "" >> README.md
-  find . -type f \
+  find -L . -type f \
     \( -name "*.mp4" -o -name "*.wav" -o -name "*.mp3" \) | while read j
   do
     echo "- [$j]($j)" >> README.md

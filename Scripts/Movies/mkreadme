@@ -26,7 +26,7 @@ do
   echo "## [${avi}](${avi}/README.md)" >> README.md
   echo "" >> README.md
   echo "- [${avi} Video Slideshow](${avi}/slides.html)" >> README.md
-  find ${avi} -type f -name "*.mp4" | while read i
+  find -L ${avi} -type f -name "*.mp4" | while read i
   do
     echo "- [$i]($i)" >> README.md
   done
@@ -36,7 +36,7 @@ do
   echo "" >> README.md
   echo "These video files of ${avi} were all generated using AI." >> README.md
   echo "" >> README.md
-  find . -type f -name "*.mp4" | while read j
+  find -L . -type f -name "*.mp4" | while read j
   do
     echo "- [$j]($j)" >> README.md
   done

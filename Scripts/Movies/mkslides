@@ -37,7 +37,7 @@ while IFS= read -r j; do
   echo "" >> slides.md
   echo "<video src=\"$j\" controls autoplay loop></video>" >> slides.md
   echo "" >> slides.md
-done < <(find . -type f -name "*.mp4")
+done < <(find -L . -type f -name "*.mp4")
  
 cat ${SCRIPT_PATH}/../../autoplay.js >> slides.md
 echo "" >> slides.md
@@ -62,7 +62,7 @@ do
     echo "" >> slides.md
     echo "<video src=\"$j\" controls autoplay loop></video>" >> slides.md
     echo "" >> slides.md
-  done < <(find . -type f -name "*.mp4")
+  done < <(find -L . -type f -name "*.mp4")
  
   cat ${SCRIPT_PATH}/../../autoplay.js >> slides.md
   echo "" >> slides.md

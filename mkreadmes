@@ -47,7 +47,7 @@ while IFS= read -r i; do
     printf "|\n" >> README.md
     numcol=0
   }
-done < <(find Music -type d)
+done < <(find -L Music -type d)
 close_table ${numcol}
 [ -x Scripts/Music/mkreadme ] && Scripts/Music/mkreadme
 
@@ -71,7 +71,7 @@ while IFS= read -r i; do
     printf "|\n" >> README.md
     numcol=0
   }
-done < <(find Movies -type d)
+done < <(find -L Movies -type d)
 close_table ${numcol}
 echo "" >> README.md
 [ -x Scripts/Movies/mkreadme ] && Scripts/Movies/mkreadme
@@ -96,7 +96,7 @@ while IFS= read -r i; do
     printf "|\n" >> README.md
     numcol=0
   }
-done < <(find Pictures -type d)
+done < <(find -L Pictures -type d)
 close_table ${numcol}
 echo "" >> README.md
 [ -x Scripts/Pictures/mkreadme ] && Scripts/Pictures/mkreadme

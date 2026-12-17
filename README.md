@@ -37,6 +37,13 @@ The default Marp slideshow does not auto play, manual clicks are required to mov
 next or previous slide. To add auto play to a Marp slideshow, a `<script>` is embedded
 in the generated HTML. The script details can be found in [Enhancements.md](Enhancements.md).
 
+### Individual slide duration of video slideshows
+
+Slideshows of multiple videos are generated. Each slide in these video slideshows is configured
+with its own custom duration. The `ffprobe` utility is used to determine the length of the video
+and the slide duration set to that length if longer than 30 seconds. The JavaScript used
+to configure video slide duration can be found in [Enhancements.md](Enhancements.md).
+
 ### Overlapping audio in video slideshows
 
 In Marp HTML decks, all slides live in the same document, so embedded `<video>` tags

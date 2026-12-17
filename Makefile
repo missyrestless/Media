@@ -1,4 +1,5 @@
 all: clean
+	Scripts/Movies/updthumbs
 	Scripts/Movies/mkslides
 	Scripts/Pictures/mkslides
 	./mkreadmes

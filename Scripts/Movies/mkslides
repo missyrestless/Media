@@ -27,8 +27,8 @@ else
   fi
 fi
 
-cp ../Snippets/Movies/pre.md slides.md
-cat ../Snippets/Movies/style.js >> slides.md
+cp ${SCRIPT_PATH}/../../Snippets/Movies/pre.md slides.md
+cat ${SCRIPT_PATH}/../../Snippets/Movies/style.js >> slides.md
 
 first=1
 while IFS= read -r j; do
@@ -39,11 +39,11 @@ while IFS= read -r j; do
   echo "" >> slides.md
 done < <(find . -type f -name "*.mp4")
  
-cat ../autoplay.js >> slides.md
+cat ${SCRIPT_PATH}/../../autoplay.js >> slides.md
 echo "" >> slides.md
-cat ../audio.js >> slides.md
+cat ${SCRIPT_PATH}/../../audio.js >> slides.md
 
-${MARP} --html --theme ../gaia.scss slides.md -o slides.html
+${MARP} --html --theme ${SCRIPT_PATH}/../../gaia.scss slides.md -o slides.html
 
 for avi in *
 do
@@ -53,8 +53,8 @@ do
   first=1
   cd ${avi}
 
-  cp ../../Snippets/Movies/pre.md slides.md
-  cat ../../Snippets/Movies/style.js >> slides.md
+  cp ${SCRIPT_PATH}/../../Snippets/Movies/pre.md slides.md
+  cat ${SCRIPT_PATH}/../../Snippets/Movies/style.js >> slides.md
 
   while IFS= read -r j; do
     [ "${first}" ] || echo "---" >> slides.md
@@ -64,10 +64,10 @@ do
     echo "" >> slides.md
   done < <(find . -type f -name "*.mp4")
  
-  cat ../../autoplay.js >> slides.md
+  cat ${SCRIPT_PATH}/../../autoplay.js >> slides.md
   echo "" >> slides.md
-  cat ../../audio.js >> slides.md
+  cat ${SCRIPT_PATH}/../../audio.js >> slides.md
 
-  ${MARP} --html --theme ../../gaia.scss slides.md -o slides.html
+  ${MARP} --html --theme ${SCRIPT_PATH}/../../gaia.scss slides.md -o slides.html
   cd ..
 done

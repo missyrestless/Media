@@ -1,6 +1,6 @@
 all: clean
-	Movies/mkslides
-	Pictures/mkslides
+	Scripts/Movies/mkslides
+	Scripts/Pictures/mkslides
 	./mkreadmes
 
 archive:

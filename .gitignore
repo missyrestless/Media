@@ -1,5 +1,7 @@
-# Downloaded media ready to be renamed
-*/Misc/
+# Ignore media folders
+Movies/
+Music/
+Pictures/
 
 # Add media to repository issues and links to that stored media
 # rather than adding the media with commits to the repository

@@ -60,14 +60,14 @@ tar cf - ${PRODUCT}/LICENSE ${PRODUCT}/VERSION \
          ${PRODUCT}/Enhancements.md \
          ${PRODUCT}/Makefile \
          ${PRODUCT}/preamble \
-         ${PRODUCT}/Music/mkreadme \
-         ${PRODUCT}/Pictures/mkslides \
-         ${PRODUCT}/Pictures/mkreadme \
-         ${PRODUCT}/Pictures/pre.md \
-         ${PRODUCT}/Movies/mkslides \
-         ${PRODUCT}/Movies/mkreadme \
-         ${PRODUCT}/Movies/style.js \
-         ${PRODUCT}/Movies/pre.md | gzip -9 > ${PRODUCT}/${PRODUCT}-${VERSION}.tar.gz
+         ${PRODUCT}/Scripts/Music/mkreadme \
+         ${PRODUCT}/Scripts/Pictures/mkslides \
+         ${PRODUCT}/Scripts/Pictures/mkreadme \
+         ${PRODUCT}/Snippets/Pictures/pre.md \
+         ${PRODUCT}/Scripts/Movies/mkslides \
+         ${PRODUCT}/Scripts/Movies/mkreadme \
+         ${PRODUCT}/Snippets/Movies/style.js \
+         ${PRODUCT}/Snippets/Movies/pre.md | gzip -9 > ${PRODUCT}/${PRODUCT}-${VERSION}.tar.gz
 
 cd "${SCRIPT_PATH}"
 

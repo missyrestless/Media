@@ -21,8 +21,4 @@ fi
 
 rm -f MediaArchive-${VERSION}.zip
 
-zip MediaArchive-${VERSION}.zip \
-    Music/*/*.mp3 \
-    Music/*/*.mp4 \
-    Movies/*/*.mp4 \
-    Pictures/*/*.jpg
+zip -r MediaArchive-${VERSION}.zip Music Movies Pictures

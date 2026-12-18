@@ -1,0 +1,46 @@
+#!/bin/bash
+#
+# SyncMedia - synchronize local media storage with remote server using rsync
+#
+
+HST="ronnie@10.0.1.55"
+MOVS="Movies"
+MUSE="Music"
+PICS="Pictures"
+RDEST="/u/media"
+LDEST="/Volumes/PRO-G40/media"
+
+SCRIPT_PATH="$(
+  cd "$(dirname "$0")"
+  pwd -P
+)"
+have_real=$(type -p realpath)
+[ "${have_real}" ] && SCRIPT_PATH="$(realpath $SCRIPT_PATH)"
+
+cd "${SCRIPT_PATH}"
+cd ..
+
+[ -d "${PICS}" ] || {
+    echo "$PICS does not exist or is not a directory. Exiting."
+    exit 1
+}
+
+if [ -f "${PICS}/Sable/Sable_Port_Ready_Good.jpg" ]; then
+  MEDIA="AI"
+else
+  if [ -f "${MOVS}/Corinna/Corinna_Slideshow_Movie.mp4" ]; then
+    MEDIA="Real"
+  else
+    echo "Cannot locate identifying media. Exiting."
+    exit 1
+  fi
+fi
+
+# Sync to local volume
+rsync -a -H --delete "${MOVS}/" "${LDEST}/${MEDIA}/${MOVS}"
+rsync -a -H --delete "${MUSE}/" "${LDEST}/${MEDIA}/${MUSE}"
+rsync -a -H --delete "${PICS}/" "${LDEST}/${MEDIA}/${PICS}"
+# Sync to remote storage
+rsync -a -H --delete "${MOVS}/" "${HST}:${RDEST}/${MEDIA}/${MOVS}"
+rsync -a -H --delete "${MUSE}/" "${HST}:${RDEST}/${MEDIA}/${MUSE}"
+rsync -a -H --delete "${PICS}/" "${HST}:${RDEST}/${MEDIA}/${PICS}"

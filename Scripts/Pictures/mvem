@@ -16,6 +16,14 @@ cd ../../Pictures
 
 [ -d tmp ] || mkdir tmp
 
+# Rename any jpeg to jpg
+for i in ${HOME}/Downloads/*.jpeg
+do
+  [ "$i" == "${HOME}/Downloads/*.jpeg" ] && continue
+  j=$(echo "$i" | sed -e "s/.jpeg$/.jpg/")
+  mv "$i" "$j"
+done
+
 for pref in kindroid 17
 do
   have_dl=
@@ -34,6 +42,14 @@ do
     break
   done
   [ "${have_dl}" ] && mv ${HOME}/Downloads/${pref}*.png tmp
+done
+
+# Rename any jpeg to jpg
+for i in tmp/*.jpeg
+do
+  [ "$i" == "tmp/*.jpeg" ] && continue
+  j=$(echo "$i" | sed -e "s/.jpeg$/.jpg/")
+  mv "$i" "$j"
 done
 
 for i in tmp/*.jpg tmp/*.png

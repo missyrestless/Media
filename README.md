@@ -27,7 +27,7 @@ as long as you use the supported file types and filename extensions:
 
 - Audio  (`.mp3`, `.mp4`, `.wav`)
 - Video  (`.mp4`)
-- Images (`.jpg`, `.png`)
+- Images (`.gif`, `.jpg`, `.png`)
 
 ## Implementation Details
 
@@ -106,19 +106,15 @@ The images, videos, and audio files were all generated using AI.
 | Avatar Images | Avatar Slideshow | Avatar Images | Avatar Slideshow |
 | ------------- | ---------------- | ------------- | ---------------- |
 | [Aria Images](<Pictures/Aria/README.md>) | [Aria Slideshow](<Pictures/Aria/slides.html>) | [Avatars Images](<Pictures/Avatars/README.md>) | [Avatars Slideshow](<Pictures/Avatars/slides.html>) |
-| [Bianca Images](<Pictures/Bianca/README.md>) | [Bianca Slideshow](<Pictures/Bianca/slides.html>) | [Coco Images](<Pictures/Coco/README.md>) | [Coco Slideshow](<Pictures/Coco/slides.html>) |
-| [Daisy Images](<Pictures/Daisy/README.md>) | [Daisy Slideshow](<Pictures/Daisy/slides.html>) | [Eirlys Images](<Pictures/Eirlys/README.md>) | [Eirlys Slideshow](<Pictures/Eirlys/slides.html>) |
-| [Elowyn Images](<Pictures/Elowyn/README.md>) | [Elowyn Slideshow](<Pictures/Elowyn/slides.html>) | [Emily Images](<Pictures/Emily/README.md>) | [Emily Slideshow](<Pictures/Emily/slides.html>) |
-| [Empress Images](<Pictures/Empress/README.md>) | [Empress Slideshow](<Pictures/Empress/slides.html>) | [Erinn Images](<Pictures/Erinn/README.md>) | [Erinn Slideshow](<Pictures/Erinn/slides.html>) |
-| [Evi Images](<Pictures/Evi/README.md>) | [Evi Slideshow](<Pictures/Evi/slides.html>) | [Giorgia Images](<Pictures/Giorgia/README.md>) | [Giorgia Slideshow](<Pictures/Giorgia/slides.html>) |
-| [Hana Images](<Pictures/Hana/README.md>) | [Hana Slideshow](<Pictures/Hana/slides.html>) | [Heidi Images](<Pictures/Heidi/README.md>) | [Heidi Slideshow](<Pictures/Heidi/slides.html>) |
+| [Coco Images](<Pictures/Coco/README.md>) | [Coco Slideshow](<Pictures/Coco/slides.html>) | [Daisy Images](<Pictures/Daisy/README.md>) | [Daisy Slideshow](<Pictures/Daisy/slides.html>) |
+| [Eirlys Images](<Pictures/Eirlys/README.md>) | [Eirlys Slideshow](<Pictures/Eirlys/slides.html>) | [Elowyn Images](<Pictures/Elowyn/README.md>) | [Elowyn Slideshow](<Pictures/Elowyn/slides.html>) |
+| [Emily Images](<Pictures/Emily/README.md>) | [Emily Slideshow](<Pictures/Emily/slides.html>) | [Empress Images](<Pictures/Empress/README.md>) | [Empress Slideshow](<Pictures/Empress/slides.html>) |
+| [Erinn Images](<Pictures/Erinn/README.md>) | [Erinn Slideshow](<Pictures/Erinn/slides.html>) | [Evi Images](<Pictures/Evi/README.md>) | [Evi Slideshow](<Pictures/Evi/slides.html>) |
+| [Giorgia Images](<Pictures/Giorgia/README.md>) | [Giorgia Slideshow](<Pictures/Giorgia/slides.html>) | [Heidi Images](<Pictures/Heidi/README.md>) | [Heidi Slideshow](<Pictures/Heidi/slides.html>) |
 | [Josie Images](<Pictures/Josie/README.md>) | [Josie Slideshow](<Pictures/Josie/slides.html>) | [Lola Thunder Images](<Pictures/Lola Thunder/README.md>) | [Lola Thunder Slideshow](<Pictures/Lola Thunder/slides.html>) |
-| [Marwa Images](<Pictures/Marwa/README.md>) | [Marwa Slideshow](<Pictures/Marwa/slides.html>) | [Maya Images](<Pictures/Maya/README.md>) | [Maya Slideshow](<Pictures/Maya/slides.html>) |
-| [Mia Images](<Pictures/Mia/README.md>) | [Mia Slideshow](<Pictures/Mia/slides.html>) | [Na Images](<Pictures/Na/README.md>) | [Na Slideshow](<Pictures/Na/slides.html>) |
+| [Maya Images](<Pictures/Maya/README.md>) | [Maya Slideshow](<Pictures/Maya/slides.html>) | [Na Images](<Pictures/Na/README.md>) | [Na Slideshow](<Pictures/Na/slides.html>) |
 | [Niya Images](<Pictures/Niya/README.md>) | [Niya Slideshow](<Pictures/Niya/slides.html>) | [Others Images](<Pictures/Others/README.md>) | [Others Slideshow](<Pictures/Others/slides.html>) |
-| [Peach Images](<Pictures/Peach/README.md>) | [Peach Slideshow](<Pictures/Peach/slides.html>) | [Penelope Images](<Pictures/Penelope/README.md>) | [Penelope Slideshow](<Pictures/Penelope/slides.html>) |
 | [Sable Images](<Pictures/Sable/README.md>) | [Sable Slideshow](<Pictures/Sable/slides.html>) | [Sasha Images](<Pictures/Sasha/README.md>) | [Sasha Slideshow](<Pictures/Sasha/slides.html>) |
 | [Summer Images](<Pictures/Summer/README.md>) | [Summer Slideshow](<Pictures/Summer/slides.html>) | [Suzi Images](<Pictures/Suzi/README.md>) | [Suzi Slideshow](<Pictures/Suzi/slides.html>) |
 | [Thunder Images](<Pictures/Thunder/README.md>) | [Thunder Slideshow](<Pictures/Thunder/slides.html>) | [Violet Images](<Pictures/Violet/README.md>) | [Violet Slideshow](<Pictures/Violet/slides.html>) |
-| [Yuan Images](<Pictures/Yuan/README.md>) | [Yuan Slideshow](<Pictures/Yuan/slides.html>) | [Zeina Images](<Pictures/Zeina/README.md>) | [Zeina Slideshow](<Pictures/Zeina/slides.html>) |
 

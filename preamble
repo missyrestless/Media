@@ -27,7 +27,7 @@ as long as you use the supported file types and filename extensions:
 
 - Audio  (`.mp3`, `.mp4`, `.wav`)
 - Video  (`.mp4`)
-- Images (`.jpg`, `.png`)
+- Images (`.gif`, `.jpg`, `.png`)
 
 ## Implementation Details
 

@@ -30,7 +30,7 @@ fi
 cp ${SCRIPT_PATH}/../../Snippets/Pictures/pre.md slides.md
 
 find -L . -type f \
-  \( -name "*.png" -o -name "*.jpg" \) | while read j
+  \( -name "*.png" -o -name "*.jpg" -o -name "*.gif" \) | while read j
 do
   echo "---" >> slides.md
   echo "" >> slides.md
@@ -51,7 +51,7 @@ do
   cp ${SCRIPT_PATH}/../../Snippets/Pictures/pre.md slides.md
 
   find -L . -type f \
-    \( -name "*.png" -o -name "*.jpg" \) | while read j
+    \( -name "*.png" -o -name "*.jpg" -o -name "*.gif" \) | while read j
   do
     echo "---" >> slides.md
     echo "" >> slides.md

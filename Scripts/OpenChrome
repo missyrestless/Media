@@ -1,0 +1,28 @@
+#!/bin/bash
+#
+# OpenChrome - open the MediaWebFramework top level README.md in the Chrome browser
+#
+MD="README.md"
+
+SCRIPT_PATH="$(
+  cd "$(dirname "$0")"
+  pwd -P
+)"
+have_real=$(type -p realpath)
+[ "${have_real}" ] && SCRIPT_PATH="$(realpath $SCRIPT_PATH)"
+
+cd "${SCRIPT_PATH}"
+cd ..
+
+[ -f "${MD}" ] || {
+  echo "ERROR: Cannot locate ${MD}"
+  exit 1
+}
+
+platform=$(uname -s)
+
+if [ "${platform}" == "Darwin" ]; then
+  open -a "Google Chrome" ${MD}
+else
+  google-chrome ${MD}
+fi

@@ -68,6 +68,7 @@ zip ${PRODUCT}/${PRODUCT}-${VERSION}.zip \
     ${PRODUCT}/Snippets/Pictures/pre.md \
     ${PRODUCT}/Scripts/Movies/getlen \
     ${PRODUCT}/Scripts/Movies/mkthumbs \
+    ${PRODUCT}/Scripts/Movies/updthumbs \
     ${PRODUCT}/Scripts/Movies/m4v2mp4 \
     ${PRODUCT}/Scripts/Movies/mkslides \
     ${PRODUCT}/Scripts/Movies/mkreadme \

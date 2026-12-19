@@ -11,6 +11,7 @@ have_real=$(type -p realpath)
 [ "${have_real}" ] && SCRIPT_PATH="$(realpath $SCRIPT_PATH)"
 
 cd "${SCRIPT_PATH}"
+cd ..
 
 if [ -f VERSION ]; then
   source VERSION

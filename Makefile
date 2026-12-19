@@ -2,15 +2,42 @@ all: clean
 	Scripts/Movies/updthumbs
 	Scripts/Movies/mkslides
 	Scripts/Pictures/mkslides
-	./mkreadmes
+	Scripts/mkreadmes
+
+ai:
+	Scripts/SetupAI
+
+real:
+	Scripts/SetupReal
 
 archive:
-	./mkarchive
+	Scripts/mkarchive
 
 clean:
 	rm -f .DS_Store */.DS_Store */*/.DS_Store
 
+help:
+	@echo ""
+	@echo "make         - Generate markdown and html from media files"
+	@echo "make archive - Create a zip archive of the media folders"
+	@echo "make sync    - Synchronize media folders with remote storage"
+	@echo "make thumbs  - Generate thumbnails for all videos"
+	@echo "make ai      - Delete media files, copy AI media, generate markdown and html"
+	@echo "make real    - Delete media files, copy real media, generate markdown and html"
+	@echo "make marp    - Install Marp CLI"
+	@echo "make release - Generate a Github release from the current repository main branch"
+	@echo "make help    - Display help on supported Makefile targets"
+
+marp:
+	Scripts/install-marp
+
+release:
+	Scripts/mkrelease
+
+sync:
+	Scripts/SyncMedia
+
 thumbs:
 	Scripts/Movies/mkthumbs
 
-.PHONY : all archive clean thumbs
+.PHONY : all ai real marp archive clean release sync thumbs

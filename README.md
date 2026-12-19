@@ -22,12 +22,31 @@ Type 'make' to generate the readme's once the media files are in place.
   - Allow access to file URLs
 - Open [README.md](README.md) with a file URL in your browser
 
-I use this framework for my AI generated media but it can be any media you want
-as long as you use the supported file types and filename extensions:
+### Supported filename extensions
+
+The supported file types and filename extensions:
 
 - Audio  (`.mp3`, `.mp4`, `.wav`)
 - Video  (`.mp4`)
 - Images (`.gif`, `.jpg`, `.png`)
+
+** [Note:] ** Video files with an `m4v` filename suffix can be renamed to `mp4` when included in this framework.
+
+### Makefile targets
+
+The standard Unix `make` facility is used to perform actions. Supported Makefile targets:
+
+|  Command  |  Description  |
+| --------- | ------------- |
+| `make` | Generate markdown and html from media files        |
+| `make archive` | Create a zip archive of the media folders  |
+| `make sync` | Synchronize media folders with remote storage |
+| `make thumbs` | Generate thumbnails for all videos          |
+| `make ai` | Delete media files, copy AI media, generate markdown and html |
+| `make real` | Delete media files, copy real media, generate markdown and html |
+| `make marp` | Install Marp CLI |
+| `make release` | Generate a Github release from the current repository main branch |
+| `make help` | Display help on supported Makefile targets |
 
 ## Implementation Details
 
@@ -94,10 +113,10 @@ The images, videos, and audio files were all generated using AI.
 | [Maya Videos](<Movies/Maya/README.md>) | [Maya Video Slideshow](<Movies/Maya/slides.html>) | [Moki Videos](<Movies/Moki/README.md>) | [Moki Video Slideshow](<Movies/Moki/slides.html>) |
 | [Na Videos](<Movies/Na/README.md>) | [Na Video Slideshow](<Movies/Na/slides.html>) | [Peach Videos](<Movies/Peach/README.md>) | [Peach Video Slideshow](<Movies/Peach/slides.html>) |
 | [Penelope Videos](<Movies/Penelope/README.md>) | [Penelope Video Slideshow](<Movies/Penelope/slides.html>) | [Sable Videos](<Movies/Sable/README.md>) | [Sable Video Slideshow](<Movies/Sable/slides.html>) |
-| [Sasha Videos](<Movies/Sasha/README.md>) | [Sasha Video Slideshow](<Movies/Sasha/slides.html>) | [Summer Videos](<Movies/Summer/README.md>) | [Summer Video Slideshow](<Movies/Summer/slides.html>) |
-| [Suzi Videos](<Movies/Suzi/README.md>) | [Suzi Video Slideshow](<Movies/Suzi/slides.html>) | [Underwater Videos](<Movies/Underwater/README.md>) | [Underwater Video Slideshow](<Movies/Underwater/slides.html>) |
-| [Violet Videos](<Movies/Violet/README.md>) | [Violet Video Slideshow](<Movies/Violet/slides.html>) | [Waterfall Videos](<Movies/Waterfall/README.md>) | [Waterfall Video Slideshow](<Movies/Waterfall/slides.html>) |
-| [Yuan Videos](<Movies/Yuan/README.md>) | [Yuan Video Slideshow](<Movies/Yuan/slides.html>) | | |
+| [Sakura Videos](<Movies/Sakura/README.md>) | [Sakura Video Slideshow](<Movies/Sakura/slides.html>) | [Sasha Videos](<Movies/Sasha/README.md>) | [Sasha Video Slideshow](<Movies/Sasha/slides.html>) |
+| [Summer Videos](<Movies/Summer/README.md>) | [Summer Video Slideshow](<Movies/Summer/slides.html>) | [Suzi Videos](<Movies/Suzi/README.md>) | [Suzi Video Slideshow](<Movies/Suzi/slides.html>) |
+| [Underwater Videos](<Movies/Underwater/README.md>) | [Underwater Video Slideshow](<Movies/Underwater/slides.html>) | [Violet Videos](<Movies/Violet/README.md>) | [Violet Video Slideshow](<Movies/Violet/slides.html>) |
+| [Waterfall Videos](<Movies/Waterfall/README.md>) | [Waterfall Video Slideshow](<Movies/Waterfall/slides.html>) | [Yuan Videos](<Movies/Yuan/README.md>) | [Yuan Video Slideshow](<Movies/Yuan/slides.html>) |
 
 
 ## [AI Generated Images](Pictures/README.md)
@@ -117,7 +136,8 @@ The images, videos, and audio files were all generated using AI.
 | [Katrine Images](<Pictures/Katrine/README.md>) | [Katrine Slideshow](<Pictures/Katrine/slides.html>) | [Lola Thunder Images](<Pictures/Lola Thunder/README.md>) | [Lola Thunder Slideshow](<Pictures/Lola Thunder/slides.html>) |
 | [Maya Images](<Pictures/Maya/README.md>) | [Maya Slideshow](<Pictures/Maya/slides.html>) | [Na Images](<Pictures/Na/README.md>) | [Na Slideshow](<Pictures/Na/slides.html>) |
 | [Niya Images](<Pictures/Niya/README.md>) | [Niya Slideshow](<Pictures/Niya/slides.html>) | [Others Images](<Pictures/Others/README.md>) | [Others Slideshow](<Pictures/Others/slides.html>) |
-| [Sable Images](<Pictures/Sable/README.md>) | [Sable Slideshow](<Pictures/Sable/slides.html>) | [Sasha Images](<Pictures/Sasha/README.md>) | [Sasha Slideshow](<Pictures/Sasha/slides.html>) |
-| [Summer Images](<Pictures/Summer/README.md>) | [Summer Slideshow](<Pictures/Summer/slides.html>) | [Suzi Images](<Pictures/Suzi/README.md>) | [Suzi Slideshow](<Pictures/Suzi/slides.html>) |
-| [Thunder Images](<Pictures/Thunder/README.md>) | [Thunder Slideshow](<Pictures/Thunder/slides.html>) | [Violet Images](<Pictures/Violet/README.md>) | [Violet Slideshow](<Pictures/Violet/slides.html>) |
+| [Sable Images](<Pictures/Sable/README.md>) | [Sable Slideshow](<Pictures/Sable/slides.html>) | [Sakura Images](<Pictures/Sakura/README.md>) | [Sakura Slideshow](<Pictures/Sakura/slides.html>) |
+| [Sasha Images](<Pictures/Sasha/README.md>) | [Sasha Slideshow](<Pictures/Sasha/slides.html>) | [Summer Images](<Pictures/Summer/README.md>) | [Summer Slideshow](<Pictures/Summer/slides.html>) |
+| [Suzi Images](<Pictures/Suzi/README.md>) | [Suzi Slideshow](<Pictures/Suzi/slides.html>) | [Thunder Images](<Pictures/Thunder/README.md>) | [Thunder Slideshow](<Pictures/Thunder/slides.html>) |
+| [Violet Images](<Pictures/Violet/README.md>) | [Violet Slideshow](<Pictures/Violet/slides.html>) | | |
 

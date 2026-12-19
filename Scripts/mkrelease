@@ -8,6 +8,7 @@ have_real=$(type -p realpath)
 [ "${have_real}" ] && SCRIPT_PATH="$(realpath $SCRIPT_PATH)"
 
 cd "${SCRIPT_PATH}"
+cd ..
 
 usage() {
     printf "\nUsage: mkrelease [-b branch] [-d] [-p] [-u]"
@@ -54,7 +55,6 @@ PRODUCT=$(basename "${SCRIPT_PATH}")
 cd ..
 zip ${PRODUCT}/${PRODUCT}-${VERSION}.zip \
     ${PRODUCT}/LICENSE ${PRODUCT}/VERSION \
-    ${PRODUCT}/mkreadmes \
     ${PRODUCT}/audio.js \
     ${PRODUCT}/autoplay.js \
     ${PRODUCT}/duration.js \
@@ -62,18 +62,8 @@ zip ${PRODUCT}/${PRODUCT}-${VERSION}.zip \
     ${PRODUCT}/Enhancements.md \
     ${PRODUCT}/Makefile \
     ${PRODUCT}/preamble \
-    ${PRODUCT}/Scripts/Music/mkreadme \
-    ${PRODUCT}/Scripts/Pictures/mkslides \
-    ${PRODUCT}/Scripts/Pictures/mkreadme \
-    ${PRODUCT}/Snippets/Pictures/pre.md \
-    ${PRODUCT}/Scripts/Movies/getlen \
-    ${PRODUCT}/Scripts/Movies/mkthumbs \
-    ${PRODUCT}/Scripts/Movies/updthumbs \
-    ${PRODUCT}/Scripts/Movies/m4v2mp4 \
-    ${PRODUCT}/Scripts/Movies/mkslides \
-    ${PRODUCT}/Scripts/Movies/mkreadme \
-    ${PRODUCT}/Snippets/Movies/style.js \
-    ${PRODUCT}/Snippets/Movies/pre.md
+    ${PRODUCT}/Scripts \
+    ${PRODUCT}/Snippets
 
 cd "${SCRIPT_PATH}"
 

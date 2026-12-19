@@ -10,6 +10,7 @@ have_real=$(type -p realpath)
 [ "${have_real}" ] && SCRIPT_PATH="$(realpath $SCRIPT_PATH)"
 
 cd "${SCRIPT_PATH}"
+cd ..
 
 for summ in Scripts/*/sumem
 do

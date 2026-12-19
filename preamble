@@ -22,12 +22,31 @@ Type 'make' to generate the readme's once the media files are in place.
   - Allow access to file URLs
 - Open [README.md](README.md) with a file URL in your browser
 
-I use this framework for my AI generated media but it can be any media you want
-as long as you use the supported file types and filename extensions:
+### Supported filename extensions
+
+The supported file types and filename extensions:
 
 - Audio  (`.mp3`, `.mp4`, `.wav`)
 - Video  (`.mp4`)
 - Images (`.gif`, `.jpg`, `.png`)
+
+** [Note:] ** Video files with an `m4v` filename suffix can be renamed to `mp4` when included in this framework.
+
+### Makefile targets
+
+The standard Unix `make` facility is used to perform actions. Supported Makefile targets:
+
+|  Command  |  Description  |
+| --------- | ------------- |
+| `make` | Generate markdown and html from media files        |
+| `make archive` | Create a zip archive of the media folders  |
+| `make sync` | Synchronize media folders with remote storage |
+| `make thumbs` | Generate thumbnails for all videos          |
+| `make ai` | Delete media files, copy AI media, generate markdown and html |
+| `make real` | Delete media files, copy real media, generate markdown and html |
+| `make marp` | Install Marp CLI |
+| `make release` | Generate a Github release from the current repository main branch |
+| `make help` | Display help on supported Makefile targets |
 
 ## Implementation Details
 

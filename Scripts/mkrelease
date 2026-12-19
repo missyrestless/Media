@@ -51,7 +51,7 @@ fi
 
 make
 
-PRODUCT=$(basename "${SCRIPT_PATH}")
+PRODUCT="MediaWebFramework"
 cd ..
 zip ${PRODUCT}/${PRODUCT}-${VERSION}.zip \
     ${PRODUCT}/LICENSE ${PRODUCT}/VERSION \

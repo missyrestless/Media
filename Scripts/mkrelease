@@ -66,6 +66,7 @@ zip ${PRODUCT}/${PRODUCT}-${VERSION}.zip \
     ${PRODUCT}/Snippets
 
 cd "${SCRIPT_PATH}"
+cd ..
 
 gh release create v${VERSION} ${DRAFT} \
                   --title "${ANNO}" \
